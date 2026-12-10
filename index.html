@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이글루 렌탈샵 · 웹사이트 시안 허브</title>
+<meta name="description" content="비발디파크 이글루 렌탈샵 웹사이트 디자인 시안 5종을 한곳에서 비교하는 허브">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f6f9;
+    --paper:#ffffff;
+    --ink:#0e1a2b;
+    --ink-2:#4a5a70;
+    --ink-3:#8696aa;
+    --line:#dfe6ee;
+    --cyan:#12c9e0;
+    --cyan-deep:#0796ab;
+    --cyan-soft:#e3f8fb;
+    --lav:#9aa7e8;
+    --shadow:0 1px 2px rgba(14,26,43,.06), 0 8px 24px -12px rgba(14,26,43,.18);
+    --shadow-lg:0 2px 4px rgba(14,26,43,.06), 0 24px 48px -20px rgba(14,26,43,.32);
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Pretendard",system-ui,-apple-system,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+  :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+  .en{font-family:"Space Grotesk","Pretendard",sans-serif;letter-spacing:-.01em}
+
+  /* ---------- top bar ---------- */
+  .top{
+    position:sticky;top:0;z-index:20;
+    background:rgba(243,246,249,.82);backdrop-filter:saturate(1.4) blur(12px);
+    border-bottom:1px solid transparent;transition:border-color .2s;
+  }
+  .top.scrolled{border-bottom-color:var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}
+  .brand svg{width:34px;height:34px;flex:none}
+  .brand small{display:block;font-weight:500;font-size:12px;color:var(--ink-3);letter-spacing:0;line-height:1.2}
+  .top nav{display:flex;gap:4px}
+  .top nav a{padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-2)}
+  .top nav a:hover{background:var(--paper);color:var(--ink)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:64px 0 40px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--cyan-deep);
+    background:var(--cyan-soft);padding:6px 12px;border-radius:999px}
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--cyan);display:block}
+  .hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.1;letter-spacing:-.04em;font-weight:800;margin:18px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--cyan-deep);position:relative;white-space:nowrap}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--cyan);opacity:.25;border-radius:4px;z-index:-1}
+  .hero p.lead{font-size:clamp(16px,1.6vw,18px);color:var(--ink-2);max-width:560px}
+  .hero-stats{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+  .hero-stats div{display:flex;flex-direction:column}
+  .hero-stats b{font-size:28px;font-weight:800;letter-spacing:-.03em}
+  .hero-stats span{font-size:13px;color:var(--ink-3)}
+  .hero-art{position:relative;aspect-ratio:1/1;max-width:420px;justify-self:end;width:100%}
+  .hero-art svg{width:100%;height:100%;display:block}
+  .flake{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(14,26,43,.06);animation:fall linear infinite;top:-10px}
+  @keyframes fall{to{transform:translateY(460px)}}
+
+  /* ---------- shop facts ---------- */
+  .facts{margin:24px 0 8px;background:var(--paper);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+  .facts-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .facts-head h2{font-size:18px;letter-spacing:-.02em}
+  .facts-head p{font-size:13px;color:var(--ink-3)}
+  .facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+  .fact{padding:18px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .fact:nth-child(4n){border-right:0}
+  .fact dt{font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.02em;margin-bottom:4px}
+  .fact dd{font-size:15px;font-weight:600}
+  .fact dd small{display:block;font-weight:500;color:var(--ink-2);font-size:13px}
+  .fact.wide{grid-column:span 2}
+  .price-mini{display:grid;grid-template-columns:auto 1fr 1fr;gap:2px 14px;font-size:14px;margin-top:2px}
+  .price-mini span{color:var(--ink-3);font-weight:600;font-size:12px}
+  .price-mini b{font-variant-numeric:tabular-nums}
+  .chips-inline{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+  .chips-inline span{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--cyan-soft);color:var(--cyan-deep)}
+
+  /* ---------- section head ---------- */
+  .sec{padding-top:56px;padding-bottom:24px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em;line-height:1.2}
+  .sec-head p{color:var(--ink-2);font-size:15px;margin-top:6px}
+  .filters{display:flex;gap:6px;flex-wrap:wrap}
+  .filters button{padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-2);background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);transition:.15s}
+  .filters button:hover{color:var(--ink)}
+  .filters button[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none}
+
+  /* ---------- cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:22px}
+  .card{background:var(--paper);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease, box-shadow .25s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .card.hide{display:none}
+  .thumb{position:relative;aspect-ratio:16/10;background:#e9eef3;overflow:hidden;display:block}
+  .thumb iframe{position:absolute;top:0;left:0;width:1440px;height:900px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+  .thumb .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(14,26,43,.55),transparent 45%);opacity:0;transition:.25s;display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px}
+  .thumb .shade span{background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
+  .card:hover .shade,.thumb:focus-visible .shade{opacity:1}
+  .num{position:absolute;top:12px;left:12px;z-index:2;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:13px;background:rgba(255,255,255,.92);
+    padding:4px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .title-row{display:flex;justify-content:space-between;align-items:start;gap:12px}
+  .body h3{font-size:20px;letter-spacing:-.03em;line-height:1.3}
+  .body h3 small{display:block;font-size:12px;color:var(--ink-3);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+  .meter{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex:none}
+  .meter span{font-size:11px;color:var(--ink-3);font-weight:600}
+  .meter .bar{display:flex;gap:3px}
+  .meter .bar i{width:10px;height:6px;border-radius:2px;background:var(--line)}
+  .meter .bar i.on{background:var(--cyan)}
+  .body p{font-size:14.5px;color:var(--ink-2)}
+  .swatches{display:flex;gap:6px;align-items:center}
+  .swatches i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+  .swatches em{font-style:normal;font-size:12px;color:var(--ink-3);margin-left:6px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:12px;font-weight:600;color:var(--ink-2);background:var(--bg);padding:4px 10px;border-radius:999px}
+  .actions{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+  .btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:42px;border-radius:12px;font-weight:700;font-size:14px;transition:.15s}
+  .btn.primary{background:var(--ink);color:#fff}
+  .btn.primary:hover{background:#1c2d45}
+  .btn.ghost{box-shadow:inset 0 0 0 1px var(--line)}
+  .btn.ghost:hover{background:var(--bg)}
+  .btn svg{width:16px;height:16px}
+
+  /* ---------- compare ---------- */
+  .table-wrap{background:var(--paper);border-radius:var(--r);box-shadow:var(--shadow);overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:760px;font-size:14px}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:12px;color:var(--ink-3);font-weight:700;letter-spacing:.04em;background:#fafbfd}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:#fafcfe}
+  td b{font-weight:700}
+  td a{color:var(--cyan-deep);font-weight:700}
+
+  /* ---------- notes ---------- */
+  .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .note{background:var(--paper);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+  .note h4{font-size:15px;margin-bottom:6px;display:flex;gap:8px;align-items:center}
+  .note h4 i{width:26px;height:26px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan-deep);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800}
+  .note p{font-size:14px;color:var(--ink-2)}
+  .note a{color:var(--cyan-deep);font-weight:600}
+
+  footer{padding:48px 0 56px;color:var(--ink-3);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+
+  /* ---------- preview modal ---------- */
+  .modal{position:fixed;inset:0;z-index:50;display:none;background:rgba(9,16,28,.72);backdrop-filter:blur(6px);padding:20px}
+  .modal.open{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+  .modal-bar{display:flex;align-items:center;gap:10px;color:#fff;width:min(1200px,100%);justify-content:space-between;flex-wrap:wrap}
+  .modal-bar strong{font-size:15px}
+  .seg{display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:4px}
+  .seg button{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;color:#fff}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+  .modal-tools{display:flex;gap:8px;align-items:center}
+  .modal-tools a,.modal-tools .x{height:34px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-weight:700;display:inline-flex;align-items:center}
+  .modal-tools .x{width:34px;padding:0;justify-content:center;font-size:18px}
+  .frame{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transition:width .3s ease,height .3s ease;max-width:100%}
+  .frame iframe{width:100%;height:100%;border:0;display:block}
+  .frame.desktop{width:min(1200px,100%);height:min(78vh,760px)}
+  .frame.mobile{width:390px;height:min(80vh,780px);border-radius:32px;box-shadow:0 0 0 10px #111,0 30px 80px rgba(0,0,0,.5)}
+
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{display:none}
+    .facts-grid{grid-template-columns:repeat(2,1fr)}
+    .fact:nth-child(4n){border-right:1px solid var(--line)}
+    .fact:nth-child(2n){border-right:0}
+    .notes{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px}
+    .top nav{display:none}
+    .hero{padding:40px 0 24px}
+    .grid{grid-template-columns:1fr}
+    .facts-grid{grid-template-columns:1fr}
+    .fact{border-right:0 !important}
+    .fact.wide{grid-column:auto}
+    .frame.mobile{width:100%;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+    .seg{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <rect width="48" height="48" rx="12" fill="#0e1a2b"/>
+        <path d="M9 34a15 15 0 0 1 30 0Z" fill="none" stroke="#12c9e0" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M12.5 26h23M10.5 30h27M19 19v7M29 19v7M24 26v4" stroke="#12c9e0" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M20 34v-3a4 4 0 0 1 8 0v3" fill="#0e1a2b" stroke="#fff" stroke-width="2.2"/>
+      </svg>
+      <span>이글루 렌탈샵<small>웹사이트 시안 허브</small></span>
+    </a>
+    <nav aria-label="허브 메뉴">
+      <a href="#shop">매장 정보</a>
+      <a href="#mockups">시안 5종</a>
+      <a href="#compare">비교표</a>
+      <a href="#next">다음 단계</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>홍천 · 비발디파크 · 26/27 시즌</span>
+        <h1>하나의 렌탈샵,<br><em>다섯 가지</em> 첫인상</h1>
+        <p class="lead">비발디파크 이글루 렌탈샵의 실제 정보(인스타그램·구글 지도·방문 후기)를 바탕으로, 무난한 정석형부터 톡톡 튀는 팝, 스포츠 전문샵, 귀여운 캐릭터형까지 서로 다른 방향의 홈페이지 시안을 만들었습니다. 카드를 눌러 바로 열어보거나, 모바일 화면으로 미리 볼 수 있어요.</p>
+        <div class="hero-stats">
+          <div><b class="en">5</b><span>디자인 시안</span></div>
+          <div><b class="en">24h</b><span>시즌 영업</span></div>
+          <div><b class="en">7min</b><span>비발디파크까지</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8f3f8"/><stop offset="1" stop-color="#f3f6f9"/></linearGradient>
+            <linearGradient id="dome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4edf4"/></linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="196" fill="url(#sky)"/>
+          <path d="M4 250 L90 150 L150 210 L230 110 L330 230 L396 180 L396 260 A196 196 0 0 1 4 260Z" fill="#c9e5ee"/>
+          <path d="M230 110 L252 136 L240 132 L230 146 L218 130 L208 136Z M90 150 L106 168 L96 166 L88 176 L80 164Z" fill="#fff"/>
+          <path d="M4 290 Q120 250 200 270 T396 270 L396 290 A196 196 0 0 1 4 290Z" fill="#fff"/>
+          <g transform="translate(200 300)">
+            <ellipse cx="0" cy="6" rx="120" ry="14" fill="#0e1a2b" opacity=".07"/>
+            <path d="M-105 0 A105 105 0 0 1 105 0Z" fill="url(#dome)" stroke="#0e1a2b" stroke-width="3"/>
+            <g stroke="#9fb3c4" stroke-width="2" fill="none" stroke-linecap="round">
+              <path d="M-98 -36 H98 M-84 -64 H84 M-58 -88 H58"/>
+              <path d="M-50 0 V-36 M10 0 V-36 M70 -36 V0 M-80 -36 V-64 M-20 -36 V-64 M40 -36 V-64 M-30 -64 V-88 M25 -64 V-88"/>
+            </g>
+            <path d="M-26 0 V-26 A26 26 0 0 1 26 -26 V0Z" fill="#0e1a2b"/>
+            <path d="M-26 0 V-26 A26 26 0 0 1 26 -26 V0" fill="none" stroke="#12c9e0" stroke-width="4"/>
+          </g>
+          <g transform="translate(300 250) rotate(-18)">
+            <rect x="-4" y="-70" width="8" height="78" rx="4" fill="#12c9e0"/>
+            <rect x="10" y="-66" width="8" height="78" rx="4" fill="#9aa7e8"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="shop">
+    <div class="facts">
+      <div class="facts-head">
+        <h2>조사한 실제 매장 정보</h2>
+        <p>출처: 인스타그램 @igloo_vivaldi, 구글 지도, 네이버 블로그 후기 (2026.12 확인)</p>
+      </div>
+      <dl class="facts-grid">
+        <div class="fact"><dt>상호</dt><dd>비발디파크 이글루 렌탈샵<small>IGLOO_RENTAL · 23-24 시즌 신규 오픈</small></dd></div>
+        <div class="fact"><dt>주소</dt><dd>강원 홍천군 서면 한서로 2235<small>비발디파크까지 차로 약 7분</small></dd></div>
+        <div class="fact"><dt>연락처</dt><dd>010-7927-4366<small>0507-1377-4366</small></dd></div>
+        <div class="fact"><dt>영업</dt><dd>시즌 중 24시간<small>새벽 · 밤샘 패키지 운영</small></dd></div>
+        <div class="fact wide"><dt>강점 (매장 소개 문구 기준)</dt><dd>
+          <div class="chips-inline"><span>ALL 프리미엄 의류</span><span>신상·특수 장비</span><span>빠른 렌탈</span><span>평일 셔틀 고객 무료 픽업</span><span>리프트권 패키지</span><span>스키·보드 강습</span></div>
+        </dd></div>
+        <div class="fact wide"><dt>25/26 시즌 패키지 · 리프트 + 장비 + 프리미엄 의류</dt><dd>
+          <div class="price-mini">
+            <span></span><span>주중</span><span>주말</span>
+            <span>4시간</span><b>69,000원</b><b>77,000원</b>
+            <span>6시간</span><b>83,000원</b><b>92,000원</b>
+          </div>
+        </dd></div>
+        <div class="fact"><dt>브랜드 색</dt><dd><div class="swatches"><i style="background:#12c9e0"></i><i style="background:#9aa7e8"></i><i style="background:#ffffff"></i><em>간판 시안 · 프로필 연보라</em></div></dd></div>
+        <div class="fact"><dt>로고</dt><dd>이글루 돔 라인 아이콘<small>간판: 시안 바탕 + 흰 글씨</small></dd></div>
+        <div class="fact"><dt>SNS</dt><dd><a href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener" style="color:var(--cyan-deep)">@igloo_vivaldi ↗</a><small>팔로워 약 2.9천</small></dd></div>
+        <div class="fact"><dt>참고</dt><dd>고글 대여 5,000원<small>26/27 요금은 미확인 — 매장 확인 필요</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="mockups">
+    <div class="sec-head">
+      <div>
+        <h2>디자인 시안 5종</h2>
+        <p>같은 정보, 다른 성격. 무드별로 골라 보세요.</p>
+      </div>
+      <div class="filters" role="group" aria-label="무드 필터">
+        <button aria-pressed="true" data-f="all">전체</button>
+        <button aria-pressed="false" data-f="calm">무난·신뢰</button>
+        <button aria-pressed="false" data-f="bold">튀는·젊은</button>
+        <button aria-pressed="false" data-f="soft">귀여운</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="wrap sec" id="compare">
+    <div class="sec-head">
+      <div>
+        <h2>한눈에 비교</h2>
+        <p>누구에게, 어떤 인상을 주고 싶은지에 따라 고르면 됩니다.</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>시안</th><th>첫인상</th><th>잘 맞는 손님</th><th>눈에 띄는 기능</th><th>무게감</th></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="next">
+    <div class="sec-head"><div><h2>다음 단계</h2><p>시안을 고른 뒤 실제 사이트로 옮길 때 챙길 것들</p></div></div>
+    <div class="notes">
+      <div class="note"><h4><i>1</i>방향 고르기</h4><p>마음에 드는 시안 1~2개를 고르고, 다른 시안에서 가져오고 싶은 부분(예: 03의 견적 계산기, 04의 마스코트)을 표시해 주세요.</p></div>
+      <div class="note"><h4><i>2</i>실제 자료 받기</h4><p>매장·장비·의류 실사진, 로고 원본, 26/27 시즌 확정 요금표, 강습 요금, 픽업 운행 시간이 필요합니다. 지금은 일러스트와 25/26 요금으로 채워져 있어요.</p></div>
+      <div class="note"><h4><i>3</i>예약 연결</h4><p>목업의 예약 폼은 화면만 있어요. 네이버 예약·카카오톡 채널·전화 중 어디로 연결할지 정하면 실제로 동작하게 붙일 수 있습니다.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>이글루 렌탈샵 웹사이트 시안 · 목업용 — 요금·운영 정보는 매장 확인 필요</span>
+    <a href="#top">맨 위로 ↑</a>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-bar">
+    <strong id="modal-title">미리보기</strong>
+    <div class="seg" role="group" aria-label="화면 크기">
+      <button aria-pressed="false" data-view="desktop">데스크톱</button>
+      <button aria-pressed="true" data-view="mobile">모바일</button>
+    </div>
+    <div class="modal-tools">
+      <a id="modal-open" href="#" target="_blank" rel="noopener">새 탭에서 열기 ↗</a>
+      <button class="x" id="modal-close" aria-label="닫기">×</button>
+    </div>
+  </div>
+  <div class="frame mobile" id="frame"><iframe id="modal-iframe" title="시안 미리보기"></iframe></div>
+</div>
+
+<script>
+const MOCKUPS = [
+  { id:"01-classic", no:"01", name:"스탠다드", en:"Standard", mood:"calm", level:1,
+    desc:"한눈에 정보가 들어오는 정석형 업체 홈페이지. 네이비와 간판 시안으로 깔끔하고 믿음직하게.",
+    colors:["#0e2747","#12c9e0","#ffffff","#eef3f8"], font:"Pretendard",
+    tags:["퀵메뉴","요금 탭","FAQ","예약 문의 폼"],
+    first:"깔끔·신뢰", who:"가족, 검색으로 처음 찾은 손님", feature:"퀵메뉴, 주중/주말 요금 탭, 주소 복사" },
+  { id:"02-pop", no:"02", name:"톡톡 팝", en:"Neo Brutal Pop", mood:"bold", level:5,
+    desc:"두꺼운 테두리, 형광색, 벤토 그리드. 인스타 보고 온 20대 친구들이 캡처하고 싶어지는 버전.",
+    colors:["#ffe14d","#ff4fa3","#12c9e0","#111111"], font:"Black Han Sans 계열",
+    tags:["마키 티커","인원 계산기","옷 색 바꾸기","채팅형 FAQ"],
+    first:"대담·유쾌", who:"20대 친구 무리, 커플", feature:"친구 수 계산기, 렌탈 룩 색 고르기" },
+  { id:"03-sport", no:"03", name:"스포츠 프로", en:"Pro Rental Shop", mood:"bold", level:4,
+    desc:"장비 전문성이 느껴지는 다크 스포츠 무드. 사이즈 피팅 가이드와 실시간 견적 계산기.",
+    colors:["#111418","#00e5ff","#ff6a1a","#2a2f36"], font:"Anton + Pretendard",
+    tags:["장비 카탈로그","피팅 계산","견적 계산기","야간 무드"],
+    first:"역동·전문", who:"중상급 스키어·보더, 장비 따지는 손님", feature:"키·발 사이즈 → 장비 길이 추천" },
+  { id:"04-cute", no:"04", name:"귀여운 이글루", en:"Pastel Mascot", mood:"soft", level:3,
+    desc:"이글루에 사는 펭귄 마스코트와 파스텔 톤. 입문자와 가족에게 따뜻하게 말을 거는 버전.",
+    colors:["#bfeff5","#ffc9dc","#d8d4ff","#fff3c4"], font:"Jua + Gowun Dodum",
+    tags:["마스코트","하루 타임라인","준비물 체크","말풍선 FAQ"],
+    first:"다정·말랑", who:"가족, 아이 동반, 첫 스키 입문자", feature:"마스코트 옷 갈아입히기, 준비물 체크리스트" },
+  { id:"05-premium", no:"05", name:"프리미엄 라운지", en:"Editorial Luxe", mood:"calm", level:2,
+    desc:"'ALL 프리미엄 의류'를 전면에. 넓은 여백과 세리프로 호텔 라운지 같은 고급스러움.",
+    colors:["#f6f2ea","#16161a","#b89b6a","#c9d3da"], font:"Cormorant + Noto Serif KR",
+    tags:["룩북 갤러리","멤버십 카드 요금","컨시어지","인용 리뷰"],
+    first:"절제·고급", who:"의류·장비 퀄리티 중시 손님", feature:"가로 스크롤 룩북, 멤버십형 패키지" }
+];
+
+const grid = document.getElementById("grid");
+const tbody = document.getElementById("tbody");
+const ext = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9"/></svg>';
+const phone = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="1.5" width="8" height="13" rx="2"/><path d="M7 12h2"/></svg>';
+
+MOCKUPS.forEach(m => {
+  const href = `mockups/${m.id}/index.html`;
+  const bars = Array.from({length:5},(_,i)=>`<i class="${i<m.level?'on':''}"></i>`).join("");
+  const card = document.createElement("article");
+  card.className = "card";
+  card.dataset.mood = m.mood;
+  card.innerHTML = `
+    <a class="thumb" href="${href}" target="_blank" rel="noopener" aria-label="${m.no} ${m.name} 시안 새 탭에서 열기">
+      <span class="num">${m.no}</span>
+      <iframe src="${href}" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe>
+      <span class="shade"><span>새 탭에서 열기 ↗</span></span>
+    </a>
+    <div class="body">
+      <div class="title-row">
+        <h3><small class="en">${m.en}</small>${m.no} ${m.name}</h3>
+        <div class="meter" title="튀는 정도 ${m.level}/5"><span>튀는 정도</span><div class="bar">${bars}</div></div>
+      </div>
+      <p>${m.desc}</p>
+      <div class="swatches">${m.colors.map(c=>`<i style="background:${c}"></i>`).join("")}<em>${m.font}</em></div>
+      <div class="tags">${m.tags.map(t=>`<span>${t}</span>`).join("")}</div>
+      <div class="actions">
+        <a class="btn primary" href="${href}" target="_blank" rel="noopener">열기 ${ext}</a>
+        <button class="btn ghost" data-preview="${m.id}">${phone} 모바일 미리보기</button>
+      </div>
+    </div>`;
+  grid.appendChild(card);
+
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td><a href="${href}" target="_blank" rel="noopener">${m.no} ${m.name}</a></td>
+    <td><b>${m.first}</b></td><td>${m.who}</td><td>${m.feature}</td><td>${"●".repeat(m.level)}${"○".repeat(5-m.level)}</td>`;
+  tbody.appendChild(tr);
+});
+
+/* scale live thumbnails to card width */
+const ro = new ResizeObserver(entries => {
+  entries.forEach(e => {
+    const f = e.target.querySelector("iframe");
+    if (f) f.style.transform = `scale(${e.contentRect.width / 1440})`;
+  });
+});
+document.querySelectorAll(".thumb").forEach(t => ro.observe(t));
+
+/* filters */
+document.querySelectorAll(".filters button").forEach(b => {
+  b.addEventListener("click", () => {
+    document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    const f = b.dataset.f;
+    document.querySelectorAll(".card").forEach(c => c.classList.toggle("hide", f !== "all" && c.dataset.mood !== f));
+  });
+});
+
+/* preview modal */
+const modal = document.getElementById("modal");
+const frame = document.getElementById("frame");
+const mIframe = document.getElementById("modal-iframe");
+let lastFocus = null;
+function setView(v){
+  frame.className = "frame " + v;
+  document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === v));
+}
+function openPreview(id){
+  const m = MOCKUPS.find(x => x.id === id);
+  const href = `mockups/${m.id}/index.html`;
+  lastFocus = document.activeElement;
+  document.getElementById("modal-title").textContent = `${m.no} ${m.name}`;
+  document.getElementById("modal-open").href = href;
+  mIframe.src = href;
+  setView("mobile");
+  modal.classList.add("open");
+  document.body.style.overflow = "hidden";
+  document.getElementById("modal-close").focus();
+}
+function closePreview(){
+  modal.classList.remove("open");
+  mIframe.src = "about:blank";
+  document.body.style.overflow = "";
+  if (lastFocus) lastFocus.focus();
+}
+grid.addEventListener("click", e => {
+  const b = e.target.closest("[data-preview]");
+  if (b) openPreview(b.dataset.preview);
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+/* inside the preview, make each mockup's "← 시안 목록" link leave the frame */
+mIframe.addEventListener("load", () => {
+  try {
+    mIframe.contentDocument.querySelectorAll('a[href$="index.html"]').forEach(a => {
+      if (a.getAttribute("href").startsWith("../../")) a.target = "_top";
+    });
+  } catch (e) { /* file:// origin — ignore */ }
+});
+document.getElementById("modal-close").addEventListener("click", closePreview);
+modal.addEventListener("click", e => { if (e.target === modal) closePreview(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && modal.classList.contains("open")) closePreview(); });
+
+/* header border on scroll */
+const topBar = document.getElementById("top");
+addEventListener("scroll", () => topBar.classList.toggle("scrolled", scrollY > 8), {passive:true});
+
+/* a few hero flakes */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const art = document.querySelector(".hero-art");
+  for (let i = 0; i < 14; i++) {
+    const s = document.createElement("span");
+    s.className = "flake";
+    s.style.left = Math.random()*100 + "%";
+    s.style.animationDuration = 6 + Math.random()*8 + "s";
+    s.style.animationDelay = -Math.random()*10 + "s";
+    s.style.opacity = .5 + Math.random()*.5;
+    const sz = 3 + Math.random()*5; s.style.width = s.style.height = sz + "px";
+    art.appendChild(s);
+  }
+}
+</script>
+</body>
+</html>

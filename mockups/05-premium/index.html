@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이글루 렌탈샵 — 05 프리미엄 라운지</title>
+<meta name="description" content="비발디파크 이글루 렌탈샵 — 일반의류 없는 ALL 프리미엄 의류, 신상 장비, 24시간 라운지형 렌탈.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F5F1E8;
+  --paper:#FBF9F4;
+  --bone:#ECE6DA;
+  --ink:#16171B;
+  --ink-soft:#3A3A3E;
+  --mute:#7A756B;
+  --line:rgba(22,23,27,.14);
+  --line-strong:rgba(22,23,27,.32);
+  --gold:#A88C5C;
+  --gold-soft:#CDB991;
+  --serif-en:'Cormorant Garamond', 'Noto Serif KR', serif;
+  --serif-ko:'Noto Serif KR', 'Cormorant Garamond', serif;
+  --sans:'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  --gutter:clamp(20px, 5vw, 72px);
+  --max:1320px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.8;letter-spacing:-.005em;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+::selection{background:var(--ink);color:var(--ivory)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.en{font-family:var(--serif-en);font-style:italic;font-weight:300;letter-spacing:.01em}
+.eyebrow{font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
+.hair{height:1px;background:var(--line);border:0;margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- back link ---------- */
+.back-index{position:fixed;left:18px;bottom:18px;z-index:60;font-size:12px;letter-spacing:.08em;color:var(--ink);padding:9px 14px;background:rgba(251,249,244,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);transition:background .4s var(--ease),color .4s var(--ease)}
+.back-index:hover{background:var(--ink);color:var(--ivory)}
+
+/* ---------- header ---------- */
+.masthead{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .5s var(--ease),border-color .5s var(--ease);border-bottom:1px solid transparent}
+.masthead.is-solid{background:rgba(245,241,232,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom-color:var(--line)}
+.masthead-inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:78px}
+.mast-nav{display:flex;gap:30px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.mast-nav a{position:relative;padding:4px 0}
+.mast-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:currentColor;transition:right .5s var(--ease)}
+.mast-nav a:hover::after{right:0}
+.mast-right{justify-self:end;display:flex;align-items:center;gap:22px;font-size:12px;letter-spacing:.12em}
+.mast-tel{color:var(--ink-soft)}
+.mast-cta{border:1px solid var(--ink);padding:9px 18px;letter-spacing:.18em;text-transform:uppercase;font-size:11px;transition:background .4s var(--ease),color .4s var(--ease)}
+.mast-cta:hover{background:var(--ink);color:var(--ivory)}
+.brand{display:flex;flex-direction:column;align-items:center;gap:4px}
+.brand svg{width:40px;height:30px}
+.brand-word{font-family:var(--serif-en);font-size:15px;letter-spacing:.34em;font-weight:500;padding-left:.34em}
+.menu-btn{display:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;align-items:center;gap:10px}
+.menu-btn i{display:block;width:22px;height:1px;background:currentColor;position:relative}
+.menu-btn i::after{content:"";position:absolute;left:0;top:6px;width:14px;height:1px;background:currentColor}
+.drawer{position:fixed;inset:0;z-index:70;background:var(--paper);display:flex;flex-direction:column;padding:28px var(--gutter);opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+.drawer.is-open{opacity:1;visibility:visible}
+.drawer-top{display:flex;justify-content:space-between;align-items:center}
+.drawer nav{margin-top:12vh;display:flex;flex-direction:column;gap:10px}
+.drawer nav a{font-family:var(--serif-ko);font-weight:300;font-size:30px;display:flex;align-items:baseline;gap:16px;padding:8px 0;border-bottom:1px solid var(--line)}
+.drawer nav a small{font-family:var(--serif-en);font-style:italic;font-size:15px;color:var(--gold)}
+.drawer-foot{margin-top:auto;font-size:13px;color:var(--mute);line-height:2}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:110px;overflow:hidden;background:linear-gradient(180deg,var(--paper) 0%,var(--ivory) 70%)}
+.hero-art{position:absolute;inset:0;pointer-events:none}
+.hero-art svg{position:absolute;left:0;bottom:0;width:100%;height:auto;min-width:900px}
+.hero-art .layer{will-change:transform}
+.hero-copy{position:relative;z-index:2;padding-bottom:clamp(48px,9vh,110px)}
+.hero-kicker{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.hero-kicker span.rule{width:56px;height:1px;background:var(--ink)}
+.hero h1{font-family:var(--serif-ko);font-weight:300;font-size:clamp(38px,7.2vw,104px);line-height:1.18;letter-spacing:-.035em;margin:0;max-width:12.5em}
+.hero h1 em{font-family:var(--serif-en);font-style:italic;font-weight:300;color:var(--gold);letter-spacing:-.01em}
+.hero-sub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end;margin-top:44px;border-top:1px solid var(--line);padding-top:22px}
+.hero-sub p{margin:0;max-width:30em;color:var(--ink-soft);font-size:15px}
+.hero-meta{display:flex;gap:36px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.hero-meta b{display:block;font-family:var(--serif-en);font-size:22px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink);font-style:italic}
+.scroll-cue{position:absolute;right:var(--gutter);top:50%;z-index:2;writing-mode:vertical-rl;font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:14px}
+.scroll-cue::after{content:"";width:1px;height:70px;background:linear-gradient(var(--mute),transparent)}
+
+/* ---------- section scaffolding ---------- */
+.chapter{padding:clamp(90px,13vw,180px) 0;position:relative}
+.chapter + .chapter{border-top:1px solid var(--line)}
+.chapter-head{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:clamp(24px,4vw,64px);margin-bottom:clamp(48px,7vw,96px);align-items:end}
+.no{font-family:var(--serif-en);font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:14px}
+.no::before{content:"";width:28px;height:1px;background:var(--gold)}
+.chapter-head h2{font-family:var(--serif-ko);font-weight:300;font-size:clamp(30px,4.4vw,60px);line-height:1.25;letter-spacing:-.03em;margin:0}
+.chapter-head h2 .en{display:block;font-size:.5em;color:var(--gold);margin-bottom:10px;letter-spacing:.02em}
+.lede{color:var(--ink-soft);max-width:34em;margin:22px 0 0;font-size:15.5px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+
+/* ---------- 01 philosophy ---------- */
+.essay{display:grid;grid-template-columns:minmax(150px,1fr) 1.6fr 1.4fr;gap:clamp(24px,4vw,64px)}
+.essay-quote{font-family:var(--serif-ko);font-weight:300;font-size:clamp(24px,2.6vw,36px);line-height:1.5;letter-spacing:-.02em;margin:0}
+.essay-quote .en{color:var(--gold)}
+.essay-body p{margin:0 0 1.3em;color:var(--ink-soft);font-size:15.5px}
+.essay-body p:first-child::first-letter{font-family:var(--serif-ko);float:left;font-size:58px;line-height:.9;padding:8px 12px 0 0;color:var(--ink);font-weight:300}
+.signature{display:flex;align-items:center;gap:18px;margin-top:34px;font-size:12px;letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+.signature .en{font-size:26px;color:var(--ink);letter-spacing:0;text-transform:none}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(64px,8vw,110px);border-top:1px solid var(--ink)}
+.fact{padding:26px 24px 0 0;border-right:1px solid var(--line);padding-left:24px}
+.fact:first-child{padding-left:0}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:var(--serif-en);font-weight:300;font-size:clamp(34px,4vw,52px);line-height:1.1;letter-spacing:-.01em}
+.fact span{font-size:13px;color:var(--mute)}
+
+/* ---------- 02 wardrobe ---------- */
+.wardrobe{background:var(--paper)}
+.wardrobe-bar{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:28px}
+.wardrobe-bar .eyebrow b{color:var(--ink);font-weight:500}
+.wb-ctrl{display:flex;gap:10px}
+.wb-ctrl button{width:48px;height:48px;border:1px solid var(--line-strong);border-radius:50%;display:grid;place-items:center;transition:background .4s var(--ease),color .4s var(--ease),border-color .4s}
+.wb-ctrl button:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.wb-ctrl svg{width:16px;height:16px}
+.rack{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gutter) 30px;scroll-padding-left:var(--gutter);scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+.rack::-webkit-scrollbar{display:none}
+.rack.dragging{cursor:grabbing;scroll-snap-type:none}
+.rack.dragging .look{pointer-events:none}
+.look{flex:0 0 clamp(250px,26vw,340px);scroll-snap-align:start;display:flex;flex-direction:column;user-select:none}
+.look-frame{position:relative;aspect-ratio:4/5;background:var(--bone);display:grid;place-items:center;overflow:hidden}
+.look-frame::before{content:"";position:absolute;inset:14px;border:1px solid rgba(22,23,27,.08)}
+.look-frame svg.sil{width:62%;height:auto;color:var(--c,#2c2f36);transition:color .6s var(--ease),transform 1s var(--ease);filter:drop-shadow(0 18px 22px rgba(22,23,27,.12))}
+.look:hover .look-frame svg.sil{transform:translateY(-6px) scale(1.02)}
+.look-tag{position:absolute;left:22px;top:20px;font-family:var(--serif-en);font-style:italic;font-size:15px;color:var(--mute)}
+.look-new{position:absolute;right:22px;top:22px;font-size:10px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+.look-info{padding:20px 0 0;border-bottom:1px solid var(--line);padding-bottom:18px;flex:1}
+.look-info h3{font-family:var(--serif-ko);font-weight:400;font-size:19px;margin:0 0 4px;letter-spacing:-.02em}
+.look-info p{margin:0;font-size:13.5px;color:var(--mute);line-height:1.7}
+.swatches{display:flex;align-items:center;gap:10px;margin-top:14px}
+.swatches span{font-size:11px;letter-spacing:.14em;color:var(--mute);margin-right:4px;text-transform:uppercase}
+.sw{width:18px;height:18px;border-radius:50%;background:var(--s);border:1px solid rgba(22,23,27,.18);position:relative;transition:transform .3s var(--ease)}
+.sw::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid transparent;transition:border-color .3s}
+.sw.on::after,.sw:hover::after{border-color:var(--ink)}
+.rack-progress{margin:6px var(--gutter) 0;height:1px;background:var(--line);position:relative}
+.rack-progress i{position:absolute;left:0;top:-1px;height:3px;background:var(--ink);width:20%;transition:width .2s linear}
+.wardrobe-note{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:clamp(24px,4vw,64px);margin-top:56px;font-size:14px;color:var(--ink-soft)}
+.wardrobe-note ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.wardrobe-note li{border-top:1px solid var(--line);padding-top:14px}
+.wardrobe-note li b{display:block;font-family:var(--serif-ko);font-weight:400;font-size:16px;color:var(--ink);margin-bottom:4px}
+
+/* ---------- 03 equipment ---------- */
+.gear{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:clamp(24px,4vw,64px)}
+.gear-aside{position:sticky;top:120px;align-self:start}
+.gear-aside svg{width:100%;max-width:220px;margin-top:28px;color:var(--ink)}
+.gear-list{border-top:1px solid var(--ink)}
+.gear-row{display:grid;grid-template-columns:70px 1.2fr 2fr auto;gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .6s var(--ease)}
+.gear-row::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--gold);transition:width .8s var(--ease)}
+.gear-row:hover::before{width:100%}
+.gear-row:hover{padding-left:12px}
+.gear-idx{font-family:var(--serif-en);font-style:italic;font-size:20px;color:var(--gold)}
+.gear-row h3{font-family:var(--serif-ko);font-weight:400;font-size:clamp(20px,2vw,26px);margin:0;letter-spacing:-.02em}
+.gear-row h3 small{display:block;font-family:var(--serif-en);font-style:italic;font-size:15px;color:var(--mute);font-weight:300;letter-spacing:.02em}
+.gear-row p{margin:0;color:var(--ink-soft);font-size:14.5px}
+.gear-chip{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--line-strong);padding:5px 10px;white-space:nowrap}
+
+/* ---------- 04 membership ---------- */
+.membership{background:var(--ink);color:var(--ivory)}
+.membership .no{color:rgba(245,241,232,.6)}
+.membership .chapter-head h2 .en{color:var(--gold-soft)}
+.membership .lede{color:rgba(245,241,232,.72)}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:42px}
+.daytoggle{display:inline-grid;grid-template-columns:1fr 1fr;border:1px solid rgba(245,241,232,.3);border-radius:999px;padding:4px;position:relative}
+.daytoggle button{position:relative;z-index:1;padding:10px 22px;min-width:118px;font-size:12px;letter-spacing:.2em;color:rgba(245,241,232,.66);transition:color .4s}
+.daytoggle button.on{color:var(--ink)}
+.daytoggle .knob{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--gold-soft);transition:transform .6s var(--ease)}
+.daytoggle.weekend .knob{transform:translateX(100%)}
+.toggle-note{font-size:12.5px;color:rgba(245,241,232,.55)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.mcard{position:relative;aspect-ratio:1.586/1;border-radius:14px;padding:clamp(20px,2.2vw,30px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate;transition:transform .8s var(--ease),box-shadow .8s var(--ease);transform-style:preserve-3d}
+.mcard::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bg)}
+.mcard::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at var(--mx,30%) var(--my,0%),rgba(255,255,255,.22),transparent 60%);opacity:.9}
+.mcard:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.mcard.c1{--bg:linear-gradient(135deg,#ECE6DA,#D6CCB8);color:var(--ink)}
+.mcard.c2{--bg:linear-gradient(135deg,#C9B48A,#9A7F52);color:#1a1712}
+.mcard.c3{--bg:linear-gradient(135deg,#2A2C33,#0E0F12);color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(245,241,232,.14)}
+.mc-top{display:flex;justify-content:space-between;align-items:flex-start}
+.mc-tier{font-family:var(--serif-en);font-style:italic;font-size:clamp(28px,3vw,40px);line-height:1;font-weight:300}
+.mc-label{font-size:10px;letter-spacing:.26em;text-transform:uppercase;opacity:.7;text-align:right;line-height:1.7}
+.mc-chip{width:38px;height:28px;border-radius:5px;background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.15));border:1px solid rgba(0,0,0,.12);margin-top:10px}
+.mc-price{font-family:var(--serif-en);font-size:clamp(30px,3.2vw,44px);font-weight:400;letter-spacing:.01em;line-height:1}
+.mc-price small{font-family:var(--sans);font-size:12px;letter-spacing:.06em;margin-left:6px;opacity:.7;font-weight:400}
+.mc-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;font-size:11px;letter-spacing:.14em;opacity:.78}
+.mc-example{font-size:10px;letter-spacing:.18em;border:1px solid currentColor;padding:2px 7px;opacity:.75}
+.mc-detail{margin-top:22px;font-size:13.5px;color:rgba(245,241,232,.72)}
+.mc-detail li{padding:8px 0;border-bottom:1px solid rgba(245,241,232,.12);display:flex;justify-content:space-between;gap:12px}
+.mc-detail ul{list-style:none;margin:0;padding:0}
+.mc-detail li b{font-weight:400;color:var(--ivory)}
+.addons{margin-top:56px;display:flex;flex-wrap:wrap;gap:12px 40px;font-size:13px;color:rgba(245,241,232,.66);border-top:1px solid rgba(245,241,232,.16);padding-top:22px}
+.addons b{color:var(--gold-soft);font-weight:400}
+
+/* ---------- 05 concierge ---------- */
+.concierge-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.cg{padding:40px clamp(18px,2.4vw,36px) 46px;border-right:1px solid var(--line);position:relative}
+.cg:first-child{padding-left:0}
+.cg:last-child{border-right:0;padding-right:0}
+.cg svg{width:46px;height:46px;color:var(--gold);margin-bottom:30px}
+.cg h3{font-family:var(--serif-ko);font-weight:400;font-size:22px;margin:0 0 6px;letter-spacing:-.02em}
+.cg .en{display:block;color:var(--mute);font-size:15px;margin-bottom:16px}
+.cg p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+.cg ul{list-style:none;padding:0;margin:20px 0 0;font-size:13px;color:var(--mute)}
+.cg li{padding:7px 0;border-top:1px solid var(--line)}
+.timeline{margin-top:80px;display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:clamp(24px,4vw,64px)}
+.tl-track{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.tl-track::before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:var(--line-strong)}
+.tl-step{position:relative;padding-top:34px;padding-right:18px}
+.tl-step::before{content:"";position:absolute;top:2px;left:0;width:11px;height:11px;border-radius:50%;background:var(--ivory);border:1px solid var(--ink)}
+.tl-step:last-child::before{background:var(--gold);border-color:var(--gold)}
+.tl-step b{display:block;font-family:var(--serif-en);font-style:italic;font-weight:400;font-size:20px}
+.tl-step span{font-size:13.5px;color:var(--ink-soft)}
+
+/* ---------- 06 lesson ---------- */
+.lesson{background:var(--paper)}
+.lesson-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,100px);align-items:center}
+.lesson-art{position:relative;aspect-ratio:4/5;background:var(--bone);overflow:hidden}
+.lesson-art svg{position:absolute;inset:0;width:100%;height:100%}
+.lesson-art figcaption{position:absolute;left:22px;bottom:18px;font-family:var(--serif-en);font-style:italic;font-size:15px;color:var(--mute)}
+.lesson h2{font-family:var(--serif-ko);font-weight:300;font-size:clamp(30px,4vw,54px);line-height:1.25;letter-spacing:-.03em;margin:18px 0 24px}
+.lesson h2 .en{color:var(--gold)}
+.lesson-list{margin:36px 0 0;border-top:1px solid var(--ink)}
+.ls{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.ls h3{margin:0;font-family:var(--serif-ko);font-weight:400;font-size:18px}
+.ls p{margin:0;grid-column:1 / -1;font-size:14px;color:var(--mute)}
+.ls em{font-style:normal;font-size:12px;letter-spacing:.14em;color:var(--gold);align-self:center}
+
+/* ---------- 07 voices ---------- */
+.voices{text-align:center;overflow:hidden}
+.voices .no{justify-content:center}
+.quote-stage{display:grid;max-width:980px;margin:40px auto 0}
+.qmark{grid-row:1;font-family:var(--serif-en);font-size:clamp(120px,18vw,240px);line-height:.6;color:var(--gold-soft);height:.42em;user-select:none}
+.quote{grid-row:2;grid-column:1;align-self:start;opacity:0;transform:translateY(16px);transition:opacity 1s var(--ease),transform 1s var(--ease);pointer-events:none}
+.quote.on{opacity:1;transform:none;pointer-events:auto}
+.quote blockquote{margin:0;font-family:var(--serif-ko);font-weight:300;font-size:clamp(22px,3.2vw,40px);line-height:1.55;letter-spacing:-.025em}
+.quote cite{display:block;margin-top:28px;font-style:normal;font-size:12px;letter-spacing:.22em;color:var(--mute);text-transform:uppercase}
+.q-dots{display:flex;justify-content:center;gap:14px;margin-top:48px}
+.q-dots button{width:34px;height:20px;position:relative}
+.q-dots button::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-strong);transition:background .4s,height .4s}
+.q-dots button.on::after{background:var(--ink);height:2px}
+.q-note{margin-top:18px;font-size:11.5px;color:var(--mute)}
+
+/* ---------- 08 reservation ---------- */
+.reserve-layout{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:clamp(24px,4vw,64px)}
+.reserve-side p{color:var(--ink-soft);font-size:14.5px;margin:22px 0 0}
+.reserve-side a.tel{display:inline-block;margin-top:24px;font-family:var(--serif-en);font-size:28px;font-weight:400;border-bottom:1px solid var(--gold);line-height:1.3}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px}
+.field{position:relative;display:flex;flex-direction:column}
+.field.full{grid-column:1 / -1}
+.field label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.field label b{font-family:var(--serif-ko);font-weight:400;letter-spacing:0;text-transform:none;font-size:14px;color:var(--ink);margin-right:8px}
+.field input,.field select,.field textarea{font:inherit;font-size:16px;font-weight:300;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line-strong);padding:10px 0 12px;border-radius:0;outline:none;transition:border-color .4s;-webkit-appearance:none;appearance:none;width:100%}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 12px) 52%,calc(100% - 7px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:28px}
+.field textarea{resize:vertical;min-height:96px}
+.field.opt::after{display:none}
+.field::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);transition:width .7s var(--ease)}
+.field:focus-within::after{width:100%}
+.field.err input{border-bottom-color:#9b3b2f}
+.field .err-msg{position:absolute;bottom:-22px;left:0;font-size:11.5px;color:#9b3b2f;opacity:0;transition:opacity .3s}
+.field.err .err-msg{opacity:1}
+.choices{display:flex;flex-wrap:wrap;gap:10px;padding-top:8px}
+.choices label{margin:0;cursor:pointer}
+.choices input{position:absolute;opacity:0;pointer-events:none;width:1px}
+.choices span{display:inline-block;padding:9px 18px;border:1px solid var(--line-strong);font-size:13px;letter-spacing:.04em;text-transform:none;color:var(--ink-soft);transition:all .35s var(--ease)}
+.choices input:checked + span{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.choices input:focus-visible + span{outline:1px solid var(--gold);outline-offset:3px}
+.form-foot{grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:6px}
+.form-foot small{font-size:12px;color:var(--mute);max-width:32em}
+.submit{display:inline-flex;align-items:center;gap:18px;background:var(--ink);color:var(--ivory);padding:18px 34px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;transition:background .4s var(--ease),gap .5s var(--ease)}
+.submit:hover{background:#000;gap:26px}
+.submit svg{width:18px;height:10px}
+.toast{position:fixed;left:50%;bottom:28px;z-index:80;transform:translate(-50%,30px);opacity:0;visibility:hidden;background:var(--ink);color:var(--ivory);padding:18px 26px;display:flex;gap:16px;align-items:center;font-size:14px;max-width:calc(100% - 32px);box-shadow:0 20px 50px rgba(0,0,0,.2);transition:all .6s var(--ease)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.toast .en{color:var(--gold-soft);font-size:20px}
+
+/* ---------- 09 location ---------- */
+.locate{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(28px,5vw,80px)}
+.map{position:relative;aspect-ratio:16/11;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.map svg{width:100%;height:100%}
+.map-legend{position:absolute;left:18px;bottom:14px;font-size:11px;letter-spacing:.14em;color:var(--mute)}
+.addr{font-family:var(--serif-ko);font-weight:300;font-size:clamp(22px,2.4vw,30px);line-height:1.5;letter-spacing:-.02em;margin:18px 0 30px}
+.contact-list{border-top:1px solid var(--ink)}
+.contact-list > div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.contact-list dt,.contact-list .k{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.contact-list a{border-bottom:1px solid transparent;transition:border-color .3s}
+.contact-list a:hover{border-bottom-color:var(--gold)}
+
+/* ---------- footer ---------- */
+.foot{background:var(--ink);color:rgba(245,241,232,.7);padding:90px 0 110px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:60px;border-bottom:1px solid rgba(245,241,232,.14)}
+.foot .brand{align-items:flex-start;color:var(--ivory)}
+.foot-claim{font-family:var(--serif-ko);font-weight:300;font-size:22px;color:var(--ivory);margin:26px 0 0;line-height:1.5}
+.foot h4{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft);font-weight:400;margin:0 0 16px}
+.foot ul{list-style:none;margin:0;padding:0;font-size:14px;line-height:2.2}
+.foot ul a:hover{color:var(--ivory)}
+.foot-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;font-size:12px}
+.foot-disclaimer{color:var(--gold-soft)}
+
+/* ---------- cursor halo ---------- */
+.halo{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(168,140,92,.7);border-radius:50%;pointer-events:none;z-index:90;opacity:0;transition:width .4s var(--ease),height .4s var(--ease),margin .4s var(--ease),opacity .4s,background .4s;mix-blend-mode:multiply}
+.halo.on{opacity:1}
+.halo.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(168,140,92,.08)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .essay{grid-template-columns:1fr 1.6fr}
+  .essay .essay-body{grid-column:2}
+  .gear-row{grid-template-columns:50px 1fr auto}
+  .gear-row p{grid-column:2 / -1}
+  .cards{grid-template-columns:1fr;max-width:520px}
+  .mc-detail{display:none}
+}
+@media (max-width:860px){
+  .mast-nav,.mast-tel{display:none}
+  .menu-btn{display:inline-flex}
+  .masthead-inner{height:66px}
+  .chapter-head,.essay,.gear,.wardrobe-note,.timeline,.reserve-layout{grid-template-columns:1fr}
+  .essay .essay-body{grid-column:auto}
+  .gear-aside{position:static}
+  .gear-aside svg{display:none}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .fact{padding:22px 16px 22px 0;border-bottom:1px solid var(--line)}
+  .fact:nth-child(2n){border-right:0;padding-left:16px}
+  .fact:nth-child(2n+1){padding-left:0}
+  .wardrobe-note ul{grid-template-columns:1fr}
+  .concierge-grid{grid-template-columns:1fr}
+  .cg{padding:34px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .tl-track{grid-template-columns:1fr 1fr;row-gap:28px}
+  .tl-track::before{display:none}
+  .lesson-layout,.locate{grid-template-columns:1fr}
+  .lesson-art{aspect-ratio:5/4}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-top > div:first-child{grid-column:1 / -1}
+  .scroll-cue{display:none}
+  .hero-sub{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:15px}
+  .mast-cta{padding:8px 12px;letter-spacing:.12em}
+  .brand svg{width:32px;height:24px}
+  .brand-word{font-size:12.5px;letter-spacing:.26em}
+  .hero-meta{gap:22px;flex-wrap:wrap}
+  .form{grid-template-columns:1fr;gap:30px}
+  .gear-row{grid-template-columns:36px 1fr}
+  .gear-chip{grid-column:2;justify-self:start}
+  .contact-list > div{grid-template-columns:1fr;gap:2px}
+  .foot-top{grid-template-columns:1fr}
+  .look{flex-basis:78vw}
+  .wb-ctrl button{width:42px;height:42px}
+  .submit{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+  .rv{opacity:1;transform:none}
+  .halo{display:none}
+}
+</style>
+</head>
+<body>
+
+<a class="back-index" href="../../index.html">← 시안 목록</a>
+
+<!-- ============ shared SVG symbols ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="igloo" viewBox="0 0 40 30">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 28 A16 16 0 0 1 36 28"/>
+        <path d="M2 28 H38"/>
+        <path d="M6.2 20 H15 M25 20 H33.8"/>
+        <path d="M14.4 13 H25.6"/>
+        <path d="M10 20 V28 M30 20 V28 M20 13 V17"/>
+        <path d="M15 28 V23 A5 5 0 0 1 25 23 V28"/>
+      </g>
+    </symbol>
+    <symbol id="sil-jacket" viewBox="0 0 200 240">
+      <path fill="currentColor" d="M72 34 Q100 -4 128 34 L164 50 L188 152 L167 158 L150 96 L152 214 Q100 224 48 214 L50 96 L33 158 L12 152 L36 50 Z"/>
+      <g fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1.4"><path d="M100 30 V218"/><path d="M80 34 Q100 18 120 34"/><path d="M62 150 H86 M114 150 H138"/><path d="M50 196 Q100 204 150 196"/></g>
+    </symbol>
+    <symbol id="sil-down" viewBox="0 0 200 240">
+      <path fill="currentColor" d="M76 30 L100 22 L124 30 L162 46 L186 150 L166 156 L150 96 L152 208 Q100 220 48 208 L50 96 L34 156 L14 150 L38 46 Z"/>
+      <g fill="none" stroke="rgba(0,0,0,.2)" stroke-width="1.4"><path d="M100 24 V214"/><path d="M52 70 Q100 78 148 70 M51 104 Q100 112 149 104 M51 138 Q100 146 150 138 M51 172 Q100 180 151 172"/><path d="M40 92 L160 92" opacity="0"/></g>
+    </symbol>
+    <symbol id="sil-pants" viewBox="0 0 200 240">
+      <path fill="currentColor" d="M58 18 H142 L154 226 H112 L100 84 L88 226 H46 Z"/>
+      <g fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1.4"><path d="M58 32 H142"/><path d="M100 32 V84"/><path d="M66 120 H86 V146 H66 Z M114 120 H134 V146 H114 Z"/><path d="M50 206 H90 M110 206 H150"/></g>
+    </symbol>
+    <symbol id="sil-bib" viewBox="0 0 200 240">
+      <path fill="currentColor" d="M74 10 H126 V58 H142 L154 228 H112 L100 96 L88 228 H46 L58 58 H74 Z"/>
+      <g fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1.4"><path d="M78 10 L70 0 M122 10 L130 0"/><path d="M84 26 H116 V44 H84 Z"/><path d="M58 70 H142"/><path d="M50 208 H90 M110 208 H150"/></g>
+    </symbol>
+    <symbol id="sil-suit" viewBox="0 0 200 240">
+      <path fill="currentColor" d="M74 24 L100 16 L126 24 L160 42 L182 134 L164 140 L146 88 L150 132 L156 230 H114 L100 142 L86 230 H44 L50 132 L54 88 L36 140 L18 134 L40 42 Z"/>
+      <g fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1.4"><path d="M100 18 V142"/><path d="M52 112 H148"/><path d="M62 70 H84 M116 70 H138"/></g>
+    </symbol>
+    <symbol id="sil-anorak" viewBox="0 0 200 240">
+      <path fill="currentColor" d="M70 34 Q100 -6 130 34 L166 52 L190 154 L169 160 L150 98 L152 214 Q100 222 48 214 L50 98 L31 160 L10 154 L34 52 Z"/>
+      <g fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1.4"><path d="M100 30 V90"/><path d="M68 132 H132 L126 170 H74 Z"/><path d="M100 132 V170"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ header ============ -->
+<header class="masthead" id="masthead">
+  <div class="wrap masthead-inner">
+    <nav class="mast-nav" aria-label="주요 메뉴">
+      <a href="#wardrobe">Wardrobe</a>
+      <a href="#equipment">Equipment</a>
+      <a href="#membership">Membership</a>
+      <a href="#concierge">Concierge</a>
+    </nav>
+    <button class="menu-btn" id="menuOpen" aria-label="메뉴 열기"><i></i>Menu</button>
+    <a class="brand" href="#top" aria-label="이글루 렌탈샵 홈">
+      <svg aria-hidden="true"><use href="#igloo"/></svg>
+      <span class="brand-word">IGLOO_RENTAL</span>
+    </a>
+    <div class="mast-right">
+      <a class="mast-tel" href="tel:01079274366">010 · 7927 · 4366</a>
+      <a class="mast-cta" href="#reserve">예약 문의</a>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-top">
+    <span class="brand-word">IGLOO_RENTAL</span>
+    <button id="menuClose" class="eyebrow" style="color:var(--ink)">Close ✕</button>
+  </div>
+  <nav aria-label="모바일 메뉴">
+    <a href="#philosophy"><small>01</small>철학</a>
+    <a href="#wardrobe"><small>02</small>The Wardrobe</a>
+    <a href="#equipment"><small>03</small>장비 큐레이션</a>
+    <a href="#membership"><small>04</small>패키지</a>
+    <a href="#concierge"><small>05</small>컨시어지</a>
+    <a href="#lesson"><small>06</small>프라이빗 강습</a>
+    <a href="#reserve"><small>08</small>예약 문의</a>
+  </nav>
+  <div class="drawer-foot">
+    강원특별자치도 홍천군 서면 한서로 2235<br>
+    <a href="tel:01079274366">010-7927-4366</a> · 시즌 중 24시간
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ============ hero ============ -->
+<section class="hero" aria-label="소개">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
+      <g class="layer" data-depth="0.08">
+        <circle cx="1090" cy="210" r="74" fill="none" stroke="#A88C5C" stroke-width="1" opacity=".7"/>
+        <circle cx="1090" cy="210" r="96" fill="none" stroke="#A88C5C" stroke-width=".6" opacity=".25"/>
+      </g>
+      <g class="layer" data-depth="0.16" fill="none" stroke="#16171B" stroke-width=".8" opacity=".28">
+        <path d="M0 470 L120 410 L210 440 L340 330 L430 380 L560 270 L650 330 L760 250 L880 340 L980 300 L1110 380 L1230 310 L1340 360 L1440 330"/>
+        <path d="M340 330 L360 360 L380 350 L400 372 M560 270 L582 300 L600 292 L622 318 M760 250 L784 284 L800 276 L826 306"/>
+      </g>
+      <g class="layer" data-depth="0.26">
+        <path d="M0 760 L0 560 L150 500 L260 530 L420 420 L520 470 L640 390 L760 460 L900 380 L1020 450 L1180 400 L1300 470 L1440 430 L1440 760 Z" fill="#FBF9F4"/>
+        <path d="M0 560 L150 500 L260 530 L420 420 L520 470 L640 390 L760 460 L900 380 L1020 450 L1180 400 L1300 470 L1440 430" fill="none" stroke="#16171B" stroke-width="1"/>
+        <path d="M640 390 L668 430 L690 420 L716 452 M900 380 L926 414 L946 404 L974 440 M420 420 L446 452 L466 446" fill="none" stroke="#16171B" stroke-width=".8" opacity=".55"/>
+        <!-- lift line -->
+        <path d="M980 640 L1330 300" fill="none" stroke="#16171B" stroke-width=".7" opacity=".5"/>
+        <g stroke="#16171B" stroke-width=".7" fill="none" opacity=".6">
+          <path d="M1060 562 v14 h-10 v8 h20 v-8 h-10"/>
+          <path d="M1150 475 v14 h-10 v8 h20 v-8 h-10"/>
+          <path d="M1240 388 v14 h-10 v8 h20 v-8 h-10"/>
+        </g>
+      </g>
+      <g class="layer" data-depth="0.38">
+        <path d="M0 760 L0 660 Q240 600 480 640 T960 620 T1440 650 L1440 760 Z" fill="#F5F1E8"/>
+        <path d="M0 660 Q240 600 480 640 T960 620 T1440 650" fill="none" stroke="#16171B" stroke-width=".9" opacity=".7"/>
+        <g fill="#16171B" opacity=".75">
+          <path d="M150 640 l10 -34 l10 34 z M178 646 l8 -26 l8 26 z M1280 640 l11 -38 l11 38 z M1310 646 l8 -26 l8 26 z"/>
+        </g>
+        <path d="M560 700 C 620 680 640 720 700 700 S 780 690 820 712" fill="none" stroke="#A88C5C" stroke-width="1" opacity=".8"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="scroll-cue">Scroll</div>
+
+  <div class="wrap hero-copy">
+    <div class="hero-kicker rv"><span class="rule"></span><span class="eyebrow">Vivaldi Park · Season 26/27</span></div>
+    <h1 class="rv d1">눈 위에서도,<br>옷은 <em>격</em>을 지킵니다.</h1>
+    <div class="hero-sub rv d2">
+      <p>비발디파크 곁의 작은 라운지, 이글루 렌탈샵. 일반 의류 없이 전 품목 프리미엄 의류만 갖추고, 시즌마다 새로 들인 장비로 당신의 하루를 준비합니다.</p>
+      <div class="hero-meta">
+        <div><b>All&nbsp;Premium</b>Wear</div>
+        <div><b>24h</b>In Season</div>
+        <div><b>7 min</b>To Slope</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 philosophy ============ -->
+<section class="chapter" id="philosophy">
+  <div class="wrap">
+    <div class="essay">
+      <div class="no rv">No. 01</div>
+      <div class="rv d1">
+        <p class="essay-quote">렌탈이라는 말에서<br>‘적당히’를 덜어내면,<br><span class="en">a quieter kind of luxury</span> 가 남습니다.</p>
+        <div class="signature"><span class="en">Igloo</span> Since 23/24</div>
+      </div>
+      <div class="essay-body rv d2">
+        <p>스키장에서 빌려 입는 옷은 늘 아쉬웠습니다. 바랜 색, 맞지 않는 품, 누군가의 지난 겨울이 묻어 있는 촉감. 이글루는 그 아쉬움에서 출발했습니다.</p>
+        <p>그래서 우리는 처음부터 일반 의류를 두지 않기로 했습니다. 매장에 걸린 모든 재킷과 팬츠는 프리미엄 라인이고, 장비는 시즌마다 새로 들여 관리합니다. 고르는 순간부터 기분이 달라지도록.</p>
+        <p>빠르게, 그러나 서두르지 않게. 새벽에도 밤에도 불이 켜져 있는 작은 라운지에서 당신의 하루를 정성껏 갖추어 드립니다.</p>
+      </div>
+    </div>
+
+    <div class="facts">
+      <div class="fact rv"><b>100%</b><span>프리미엄 의류 — 일반 의류 없음</span></div>
+      <div class="fact rv d1"><b>24h</b><span>시즌 중 상시 영업, 새벽·밤샘</span></div>
+      <div class="fact rv d2"><b>Free</b><span>평일 셔틀버스 이용 고객 픽업</span></div>
+      <div class="fact rv d3"><b>All-in</b><span>리프트권 + 장비 + 의류 패키지</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 wardrobe ============ -->
+<section class="chapter wardrobe" id="wardrobe">
+  <div class="wrap">
+    <div class="chapter-head">
+      <div class="no rv">No. 02</div>
+      <div class="rv d1">
+        <h2><span class="en">The Wardrobe</span>옷장을 열 듯,<br>오늘의 한 벌을 고르세요.</h2>
+        <p class="lede">이글루의 옷장에는 ‘기본형’이 없습니다. 방수·투습 원단의 쉘, 가벼운 패딩, 빕과 원피스까지 — 모든 라인이 프리미엄입니다. 색을 눌러 오늘의 톤을 맞춰 보세요.</p>
+      </div>
+    </div>
+    <div class="wardrobe-bar">
+      <span class="eyebrow"><b id="rackNow">01</b> / <span id="rackTotal">06</span> — Drag or Slide</span>
+      <div class="wb-ctrl">
+        <button id="rackPrev" aria-label="이전 룩"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M10 3 L5 8 L10 13"/></svg></button>
+        <button id="rackNext" aria-label="다음 룩"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 3 L11 8 L6 13"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="rack" id="rack" tabindex="0" aria-label="프리미엄 의류 룩북, 좌우로 스크롤">
+    <article class="look" style="--c:#2B3140">
+      <div class="look-frame"><span class="look-tag">Look 01</span><span class="look-new">New</span>
+        <svg class="sil" viewBox="0 0 200 240" aria-hidden="true"><use href="#sil-jacket"/></svg></div>
+      <div class="look-info">
+        <h3>라운지 쉘 재킷</h3>
+        <p>3레이어 방수 쉘, 후드와 파우더 스커트. 담백한 실루엣.</p>
+        <div class="swatches"><span>Tone</span><button class="sw on" style="--s:#2B3140" aria-label="미드나잇 네이비"></button><button class="sw" style="--s:#E7E2D6" aria-label="아이보리"></button><button class="sw" style="--s:#6B5A45" aria-label="모카"></button></div>
+      </div>
+    </article>
+    <article class="look" style="--c:#E4DED1">
+      <div class="look-frame"><span class="look-tag">Look 02</span><span class="look-new">New</span>
+        <svg class="sil" viewBox="0 0 200 240" aria-hidden="true"><use href="#sil-down"/></svg></div>
+      <div class="look-info">
+        <h3>퀼티드 다운 재킷</h3>
+        <p>가벼운 충전재의 퀼팅 패딩. 추운 새벽 세션을 위한 선택.</p>
+        <div class="swatches"><span>Tone</span><button class="sw on" style="--s:#E4DED1" aria-label="스노우 아이보리"></button><button class="sw" style="--s:#1D1E22" aria-label="잉크 블랙"></button><button class="sw" style="--s:#9AA3A8" aria-label="글레이셔 그레이"></button></div>
+      </div>
+    </article>
+    <article class="look" style="--c:#1E1F23">
+      <div class="look-frame"><span class="look-tag">Look 03</span>
+        <svg class="sil" viewBox="0 0 200 240" aria-hidden="true"><use href="#sil-pants"/></svg></div>
+      <div class="look-info">
+        <h3>테일러드 쉘 팬츠</h3>
+        <p>무릎 아티큘레이션과 벤틸레이션. 핏을 정돈한 스트레이트 라인.</p>
+        <div class="swatches"><span>Tone</span><button class="sw on" style="--s:#1E1F23" aria-label="잉크 블랙"></button><button class="sw" style="--s:#8C7A5E" aria-label="샌드 카키"></button><button class="sw" style="--s:#D9D3C6" aria-label="본 화이트"></button></div>
+      </div>
+    </article>
+    <article class="look" style="--c:#7A6A52">
+      <div class="look-frame"><span class="look-tag">Look 04</span>
+        <svg class="sil" viewBox="0 0 200 240" aria-hidden="true"><use href="#sil-bib"/></svg></div>
+      <div class="look-info">
+        <h3>하이웨이스트 빕 팬츠</h3>
+        <p>허리로 눈이 들지 않는 빕 구조. 보드 라이더에게 특히 추천.</p>
+        <div class="swatches"><span>Tone</span><button class="sw on" style="--s:#7A6A52" aria-label="모카"></button><button class="sw" style="--s:#3C4652" aria-label="슬레이트"></button><button class="sw" style="--s:#1E1F23" aria-label="잉크 블랙"></button></div>
+      </div>
+    </article>
+    <article class="look" style="--c:#A9B3B9">
+      <div class="look-frame"><span class="look-tag">Look 05</span><span class="look-new">New</span>
+        <svg class="sil" viewBox="0 0 200 240" aria-hidden="true"><use href="#sil-suit"/></svg></div>
+      <div class="look-info">
+        <h3>원피스 스노우 수트</h3>
+        <p>위아래가 하나로 이어진 수트. 레트로하지만 단정한 인상.</p>
+        <div class="swatches"><span>Tone</span><button class="sw on" style="--s:#A9B3B9" aria-label="아이스 블루"></button><button class="sw" style="--s:#E9E4D8" aria-label="크림"></button><button class="sw" style="--s:#4A3F35" aria-label="에스프레소"></button></div>
+      </div>
+    </article>
+    <article class="look" style="--c:#4B5547">
+      <div class="look-frame"><span class="look-tag">Look 06</span>
+        <svg class="sil" viewBox="0 0 200 240" aria-hidden="true"><use href="#sil-anorak"/></svg></div>
+      <div class="look-info">
+        <h3>하프집 아노락</h3>
+        <p>캥거루 포켓의 오버사이즈 아노락. 파크에서 여유로운 실루엣.</p>
+        <div class="swatches"><span>Tone</span><button class="sw on" style="--s:#4B5547" aria-label="올리브"></button><button class="sw" style="--s:#C9BFAE" aria-label="오트밀"></button><button class="sw" style="--s:#2B3140" aria-label="네이비"></button></div>
+      </div>
+    </article>
+  </div>
+  <div class="rack-progress" aria-hidden="true"><i id="rackBar"></i></div>
+
+  <div class="wrap">
+    <div class="wardrobe-note">
+      <div class="eyebrow rv">House Rules</div>
+      <ul class="rv d1">
+        <li><b>세탁 후 출고</b>모든 의류는 반납 후 세탁·건조·검수를 거쳐 다시 걸립니다.</li>
+        <li><b>사이즈 피팅</b>XS부터 2XL까지, 상·하의를 따로 맞춰 입을 수 있습니다.</li>
+        <li><b>기본 포함</b>패키지에 프리미엄 상·하의가 포함되며 추가 요금이 없습니다.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 equipment ============ -->
+<section class="chapter" id="equipment">
+  <div class="wrap">
+    <div class="chapter-head">
+      <div class="no rv">No. 03</div>
+      <div class="rv d1">
+        <h2><span class="en">Curated Equipment</span>새로 들인 장비,<br>쓰임에 맞춘 특수 장비.</h2>
+      </div>
+    </div>
+    <div class="gear">
+      <aside class="gear-aside rv">
+        <p class="eyebrow">Selection</p>
+        <p style="margin:14px 0 0;color:var(--ink-soft);font-size:14.5px">시즌마다 장비를 새로 들이고, 매일 아침 엣지와 바인딩을 점검합니다.</p>
+        <svg viewBox="0 0 220 260" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M60 20 Q52 20 52 40 L70 240 Q72 252 80 248 L84 40 Q82 18 70 18 Z"/>
+          <path d="M100 30 Q92 30 92 50 L110 246 Q112 256 120 252 L124 50 Q122 28 110 28 Z"/>
+          <rect x="150" y="14" width="44" height="236" rx="22"/>
+          <path d="M158 100 H186 M158 160 H186" stroke="#A88C5C"/>
+          <path d="M62 130 H82 M102 136 H122" stroke="#A88C5C"/>
+        </svg>
+      </aside>
+      <div class="gear-list">
+        <div class="gear-row rv">
+          <span class="gear-idx">i.</span>
+          <h3>신상 스키<small>Fresh Season Skis</small></h3>
+          <p>입문자를 위한 부드러운 올마운틴부터 상급자용 카빙까지. 키와 실력에 맞춰 길이를 제안합니다.</p>
+          <span class="gear-chip">New</span>
+        </div>
+        <div class="gear-row rv">
+          <span class="gear-idx">ii.</span>
+          <h3>신상 스노보드<small>Boards &amp; Bindings</small></h3>
+          <p>캠버·락커 등 형태별로 갖춘 데크와 빠른 착용이 가능한 바인딩. 스탠스 세팅은 현장에서 바로.</p>
+          <span class="gear-chip">New</span>
+        </div>
+        <div class="gear-row rv">
+          <span class="gear-idx">iii.</span>
+          <h3>특수 장비<small>Specialty Line</small></h3>
+          <p>카빙 전용 스키, 파크용 보드, 짧은 숏스키 등 경험을 넓혀 줄 장비를 별도로 준비합니다.</p>
+          <span class="gear-chip">Special</span>
+        </div>
+        <div class="gear-row rv">
+          <span class="gear-idx">iv.</span>
+          <h3>부츠 · 헬멧 · 고글<small>The Details</small></h3>
+          <p>부츠는 매일 건조·소독하고, 헬멧과 고글은 렌즈 상태까지 확인합니다. 고글 대여 5,000원.</p>
+          <span class="gear-chip">Care</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 membership ============ -->
+<section class="chapter membership" id="membership">
+  <div class="wrap">
+    <div class="chapter-head">
+      <div class="no rv">No. 04</div>
+      <div class="rv d1">
+        <h2><span class="en">The Membership</span>리프트권, 장비, 프리미엄 의류.<br>한 장으로 준비되는 하루.</h2>
+        <p class="lede">모든 패키지는 리프트 타임패스와 장비, 프리미엄 의류 상·하의를 포함합니다. 요금은 25/26 시즌 기준이며 변동될 수 있습니다.</p>
+      </div>
+    </div>
+
+    <div class="toggle-row rv">
+      <div class="daytoggle" id="dayToggle" role="group" aria-label="주중 주말 요금 전환">
+        <span class="knob"></span>
+        <button class="on" data-day="weekday" aria-pressed="true">주중</button>
+        <button data-day="weekend" aria-pressed="false">주말·공휴일</button>
+      </div>
+      <span class="toggle-note">1인 기준 · 25/26 시즌 기준, 변동 가능</span>
+    </div>
+
+    <div class="cards">
+      <div class="rv">
+        <article class="mcard c1">
+          <div class="mc-top">
+            <div><div class="mc-tier">4 Hours</div><div class="mc-chip"></div></div>
+            <div class="mc-label">Time Pass<br>Ski · Board</div>
+          </div>
+          <div class="mc-price"><span class="price" data-weekday="69000" data-weekend="77000">69,000</span><small>원</small></div>
+          <div class="mc-bottom"><span>IGLOO MEMBER</span><span>No. 0404</span></div>
+        </article>
+        <div class="mc-detail"><ul><li>리프트 4시간권<b>포함</b></li><li>장비 + 프리미엄 의류<b>포함</b></li><li>추천<b>가벼운 하루, 첫 시즌</b></li></ul></div>
+      </div>
+      <div class="rv d1">
+        <article class="mcard c2">
+          <div class="mc-top">
+            <div><div class="mc-tier">6 Hours</div><div class="mc-chip"></div></div>
+            <div class="mc-label">Time Pass<br>Most Chosen</div>
+          </div>
+          <div class="mc-price"><span class="price" data-weekday="83000" data-weekend="92000">83,000</span><small>원</small></div>
+          <div class="mc-bottom"><span>IGLOO MEMBER</span><span>No. 0606</span></div>
+        </article>
+        <div class="mc-detail"><ul><li>리프트 6시간권<b>포함</b></li><li>장비 + 프리미엄 의류<b>포함</b></li><li>추천<b>온종일 넉넉하게</b></li></ul></div>
+      </div>
+      <div class="rv d2">
+        <article class="mcard c3">
+          <div class="mc-top">
+            <div><div class="mc-tier">Dawn &amp; Night</div><div class="mc-chip"></div></div>
+            <div class="mc-label">새벽 · 밤샘<br>After Hours</div>
+          </div>
+          <div class="mc-price"><span class="price" data-weekday="62000" data-weekend="70000">62,000</span><small>원~</small></div>
+          <div class="mc-bottom"><span>IGLOO MEMBER</span><span class="mc-example">예시 요금</span></div>
+        </article>
+        <div class="mc-detail"><ul><li>새벽·야간·심야 타임<b>포함</b></li><li>장비 + 프리미엄 의류<b>포함</b></li><li>요금<b>운영 시간대별 상이 · 문의</b></li></ul></div>
+      </div>
+    </div>
+
+    <div class="addons rv">
+      <span><b>Add-on</b> 고글 대여 5,000원</span>
+      <span><b>Add-on</b> 헬멧 · 보호대 — 매장 문의</span>
+      <span><b>Note</b> 리프트 이용 시간은 스키장 운영 정책을 따릅니다</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 concierge ============ -->
+<section class="chapter" id="concierge">
+  <div class="wrap">
+    <div class="chapter-head">
+      <div class="no rv">No. 05</div>
+      <div class="rv d1">
+        <h2><span class="en">Concierge</span>도착하기 전부터,<br>이미 준비되어 있도록.</h2>
+      </div>
+    </div>
+    <div class="concierge-grid">
+      <div class="cg rv">
+        <svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1"><rect x="6" y="12" width="34" height="20" rx="3"/><path d="M6 22 H40 M14 12 V22 M24 12 V22 M32 12 V22"/><circle cx="14" cy="36" r="3"/><circle cx="32" cy="36" r="3"/></svg>
+        <h3>평일 무료 픽업</h3><span class="en">Complimentary Pick-up</span>
+        <p>평일 셔틀버스로 오시는 고객님은 정류장에서 매장까지 무료로 모십니다.</p>
+        <ul><li>평일 · 셔틀버스 이용 고객 대상</li><li>도착 예정 시간을 미리 알려 주세요</li></ul>
+      </div>
+      <div class="cg rv d1">
+        <svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1"><rect x="10" y="6" width="26" height="34" rx="2"/><path d="M16 16 H30 M16 23 H30 M16 30 H24"/><path d="M28 34 L32 38 L40 28"/></svg>
+        <h3>사전 사이즈 등록</h3><span class="en">Fitting in Advance</span>
+        <p>키·발 사이즈·선호 색을 미리 남겨 주시면 도착 전에 한 벌과 장비를 걸어 둡니다.</p>
+        <ul><li>예약 문의 폼 또는 전화로 등록</li><li>단체·가족은 인원별로 정리해 드립니다</li></ul>
+      </div>
+      <div class="cg rv d2">
+        <svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1"><circle cx="23" cy="23" r="16"/><path d="M23 12 V23 L31 28"/><path d="M23 4 V7 M23 39 V42 M4 23 H7 M39 23 H42"/></svg>
+        <h3>24시간 라운지</h3><span class="en">Open Around the Clock</span>
+        <p>시즌 중에는 불이 꺼지지 않습니다. 새벽 첫 리프트도, 밤샘 세션도 여유롭게.</p>
+        <ul><li>시즌 중 24시간 운영</li><li>비발디파크까지 차로 약 7분</li></ul>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="eyebrow rv">Your Day</div>
+      <div class="tl-track rv d1">
+        <div class="tl-step"><b>Reserve</b><span>예약 문의와 사이즈 등록</span></div>
+        <div class="tl-step"><b>Arrive</b><span>픽업 또는 매장 직접 방문</span></div>
+        <div class="tl-step"><b>Fit</b><span>준비된 의류·장비 확인과 피팅</span></div>
+        <div class="tl-step"><b>Ride</b><span>리프트권 받고 바로 슬로프로</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 lesson ============ -->
+<section class="chapter lesson" id="lesson">
+  <div class="wrap lesson-layout">
+    <figure class="lesson-art rv" style="margin:0">
+      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M0 140 L400 360 L400 500 L0 500 Z" fill="#FBF9F4"/>
+        <path d="M0 140 L400 360" stroke="#16171B" stroke-width="1" fill="none"/>
+        <path d="M60 210 C 120 230 110 270 170 290 S 240 300 260 340 S 320 380 360 400" fill="none" stroke="#A88C5C" stroke-width="1.2" stroke-dasharray="2 6"/>
+        <path d="M70 250 C 130 268 140 300 200 318 S 280 350 300 390" fill="none" stroke="#16171B" stroke-width=".8" opacity=".5"/>
+        <g transform="translate(250 300) rotate(30)" fill="none" stroke="#16171B" stroke-width="1.2" stroke-linecap="round">
+          <circle cx="0" cy="-58" r="8"/>
+          <path d="M0 -50 L-4 -22 L10 0 M-4 -22 L-22 -2"/>
+          <path d="M-2 -42 L-24 -30 M-2 -42 L18 -34"/>
+          <path d="M-38 6 L30 6" stroke="#A88C5C" stroke-width="1.6"/>
+        </g>
+        <g transform="translate(150 230) rotate(30)" fill="none" stroke="#16171B" stroke-width="1" stroke-linecap="round" opacity=".55">
+          <circle cx="0" cy="-46" r="6"/>
+          <path d="M0 -40 L-3 -18 L8 0 M-3 -18 L-16 -1 M-1 -34 L-18 -24 M-1 -34 L14 -28"/>
+          <path d="M-28 4 L24 4"/>
+        </g>
+      </svg>
+      <figcaption>Private Session — Ski &amp; Board</figcaption>
+    </figure>
+    <div class="rv d1">
+      <div class="no">No. 06</div>
+      <h2><span class="en">Private Lesson.</span><br>당신의 속도에 맞춘<br>한 사람의 코치.</h2>
+      <p style="color:var(--ink-soft);margin:0;max-width:30em">스키와 보드 모두 강습을 운영합니다. 처음 서는 분은 넘어지지 않는 법부터, 익숙한 분은 다음 턴을 위해. 장비·의류 패키지와 함께 예약하시면 동선이 한결 가벼워집니다.</p>
+      <div class="lesson-list">
+        <div class="ls"><h3>스키 프라이빗 1:1</h3><em>SKI</em><p>입문 · 중급 턴 교정 · 카빙 기초</p></div>
+        <div class="ls"><h3>보드 프라이빗 1:1</h3><em>BOARD</em><p>첫 사이드슬립부터 연속 턴, 파크 입문까지</p></div>
+        <div class="ls"><h3>패밀리 · 스몰 그룹</h3><em>2–4 GUESTS</em><p>가족·연인·친구와 함께 받는 소규모 강습 — 시간·요금은 상담 후 안내</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 voices ============ -->
+<section class="chapter voices" id="voices">
+  <div class="wrap">
+    <div class="no rv">No. 07 — Voices</div>
+    <div class="quote-stage" id="quotes">
+      <div class="qmark" aria-hidden="true">“</div>
+      <figure class="quote on" style="margin:0">
+        <blockquote>렌탈복이라는 걸 잊을 만큼 옷이 깨끗하고 예뻤어요.<br>사진이 전부 잘 나왔습니다.</blockquote>
+        <cite>— 주말 6시간 패키지 이용 고객</cite>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <blockquote>평일 셔틀로 갔는데 픽업부터 피팅까지<br>정말 빠르고 친절했어요.</blockquote>
+        <cite>— 평일 4시간 패키지 이용 고객</cite>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <blockquote>새벽 세 시에도 불이 켜져 있어서 놀랐어요.<br>장비가 새것이라 기분까지 좋았습니다.</blockquote>
+        <cite>— 밤샘 패키지 이용 고객</cite>
+      </figure>
+    </div>
+    <div class="q-dots" id="qDots" role="tablist" aria-label="후기 선택">
+      <button class="on" aria-label="후기 1"></button>
+      <button aria-label="후기 2"></button>
+      <button aria-label="후기 3"></button>
+    </div>
+    <p class="q-note">목업용 예시 후기입니다.</p>
+  </div>
+</section>
+
+<!-- ============ 08 reservation ============ -->
+<section class="chapter" id="reserve" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="chapter-head">
+      <div class="no rv">No. 08</div>
+      <div class="rv d1">
+        <h2><span class="en">Reservation</span>예약 문의</h2>
+      </div>
+    </div>
+    <div class="reserve-layout">
+      <div class="reserve-side rv">
+        <p class="eyebrow">Concierge Desk</p>
+        <p>남겨 주신 내용을 확인한 뒤 순서대로 연락드립니다. 급하신 경우 전화가 가장 빠릅니다.</p>
+        <a class="tel" href="tel:01079274366">010 7927 4366</a>
+        <p style="font-size:13px;color:var(--mute)">대표번호 0507-1377-4366</p>
+      </div>
+      <form class="form rv d1" id="reserveForm" novalidate>
+        <div class="field" id="f-name">
+          <label for="name"><b>성함</b>Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="홍길동">
+          <span class="err-msg">성함을 입력해 주세요.</span>
+        </div>
+        <div class="field" id="f-phone">
+          <label for="phone"><b>연락처</b>Phone</label>
+          <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000">
+          <span class="err-msg">연락 가능한 번호를 입력해 주세요.</span>
+        </div>
+        <div class="field">
+          <label for="date"><b>이용일</b>Date</label>
+          <input id="date" name="date" type="date">
+        </div>
+        <div class="field">
+          <label for="people"><b>인원</b>Guests</label>
+          <select id="people" name="people">
+            <option>1명</option><option selected>2명</option><option>3명</option><option>4명</option><option>5명 이상 (단체)</option>
+          </select>
+        </div>
+        <div class="field full opt">
+          <label><b>패키지</b>Package</label>
+          <div class="choices">
+            <label><input type="radio" name="pkg" value="4H" checked><span>4 Hours</span></label>
+            <label><input type="radio" name="pkg" value="6H"><span>6 Hours</span></label>
+            <label><input type="radio" name="pkg" value="Night"><span>새벽 · 밤샘</span></label>
+            <label><input type="radio" name="pkg" value="Rental"><span>장비·의류만</span></label>
+          </div>
+        </div>
+        <div class="field full opt">
+          <label><b>추가 서비스</b>Extras</label>
+          <div class="choices">
+            <label><input type="checkbox" name="extra" value="pickup"><span>평일 무료 픽업</span></label>
+            <label><input type="checkbox" name="extra" value="lesson"><span>프라이빗 강습</span></label>
+            <label><input type="checkbox" name="extra" value="goggle"><span>고글 대여</span></label>
+          </div>
+        </div>
+        <div class="field full">
+          <label for="memo"><b>사이즈 · 요청 사항</b>Notes</label>
+          <textarea id="memo" name="memo" placeholder="예) 170cm / 발 255mm / 보드 / 네이비 톤 선호"></textarea>
+        </div>
+        <div class="form-foot">
+          <small>입력하신 정보는 예약 안내 목적으로만 사용됩니다. 이 페이지는 목업으로 실제 접수되지 않습니다.</small>
+          <button class="submit" type="submit">문의 보내기
+            <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5 H17 M13 1 L17 5 L13 9"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09 location ============ -->
+<section class="chapter" id="location">
+  <div class="wrap">
+    <div class="chapter-head">
+      <div class="no rv">No. 09</div>
+      <div class="rv d1"><h2><span class="en">Find the Lounge</span>오시는 길</h2></div>
+    </div>
+    <div class="locate">
+      <div class="map rv" aria-label="약도 일러스트">
+        <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#16171B" stroke-width=".5" opacity=".12">
+            <path d="M0 60 H640 M0 140 H640 M0 220 H640 M0 300 H640 M0 380 H640 M80 0 V440 M200 0 V440 M320 0 V440 M440 0 V440 M560 0 V440"/>
+          </g>
+          <g fill="none" stroke="#16171B" stroke-width=".8" opacity=".3">
+            <path d="M420 40 Q470 20 520 50 T620 70"/><path d="M400 70 Q470 50 540 86 T640 100"/><path d="M430 110 Q500 92 560 120"/>
+          </g>
+          <path d="M-10 330 C 120 300 200 340 300 290 S 440 220 520 150 S 600 90 660 80" fill="none" stroke="#16171B" stroke-width="2.4"/>
+          <path d="M-10 330 C 120 300 200 340 300 290 S 440 220 520 150 S 600 90 660 80" fill="none" stroke="#FBF9F4" stroke-width=".8" stroke-dasharray="6 8"/>
+          <path d="M300 290 C 280 340 240 380 180 440" fill="none" stroke="#16171B" stroke-width="1" opacity=".5"/>
+          <g transform="translate(300 290)">
+            <circle r="26" fill="none" stroke="#A88C5C" stroke-width=".8" opacity=".5"/>
+            <circle r="8" fill="#16171B"/>
+            <circle r="3" fill="#CDB991"/>
+          </g>
+          <text x="318" y="330" font-family="Noto Sans KR, sans-serif" font-size="13" fill="#16171B">이글루 렌탈샵</text>
+          <text x="318" y="348" font-family="Cormorant Garamond, serif" font-style="italic" font-size="13" fill="#7A756B">Hanseo-ro 2235</text>
+          <g transform="translate(520 150)">
+            <path d="M-14 0 L0 -22 L14 0 Z" fill="none" stroke="#16171B" stroke-width="1"/>
+          </g>
+          <text x="540" y="168" font-family="Noto Sans KR, sans-serif" font-size="12" fill="#16171B">비발디파크</text>
+          <text x="400" y="228" font-family="Cormorant Garamond, serif" font-style="italic" font-size="14" fill="#A88C5C" transform="rotate(-30 400 228)">about 7 min by car</text>
+        </svg>
+        <span class="map-legend">ILLUSTRATIVE MAP — NOT TO SCALE</span>
+      </div>
+      <div class="rv d1">
+        <p class="eyebrow">Address</p>
+        <p class="addr">강원특별자치도 홍천군 서면<br>한서로 2235</p>
+        <dl class="contact-list" style="margin:0">
+          <div><dt>Drive</dt><dd style="margin:0">비발디파크에서 차로 약 7분</dd></div>
+          <div><dt>Phone</dt><dd style="margin:0"><a href="tel:01079274366">010-7927-4366</a> · <a href="tel:050713774366">0507-1377-4366</a></dd></div>
+          <div><dt>Hours</dt><dd style="margin:0">시즌 중 24시간 (새벽·밤샘 포함)</dd></div>
+          <div><dt>Instagram</dt><dd style="margin:0"><a href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener">@igloo_vivaldi</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ footer ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="#top"><svg aria-hidden="true"><use href="#igloo"/></svg><span class="brand-word">IGLOO_RENTAL</span></a>
+        <p class="foot-claim">일반의류 없는 ALL 프리미엄 의류.<br><span class="en" style="color:var(--gold-soft)">Since season 23/24.</span></p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul><li>홍천군 서면 한서로 2235</li><li>시즌 중 24시간</li><li><a href="tel:01079274366">010-7927-4366</a></li></ul>
+      </div>
+      <div>
+        <h4>Index</h4>
+        <ul><li><a href="#wardrobe">The Wardrobe</a></li><li><a href="#membership">Membership</a></li><li><a href="#lesson">Private Lesson</a></li><li><a href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© IGLOO RENTAL, Vivaldi Park. Season 26/27.</span>
+      <span class="foot-disclaimer">목업용 예시 정보 — 실제 요금·운영은 매장 문의</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="en">Merci.</span><span id="toastMsg">문의가 접수되었습니다.</span></div>
+<div class="halo" id="halo" aria-hidden="true"></div>
+
+<script>
+(function(){
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var $ = function(s, c){ return (c || document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+  /* header state */
+  var mast = $('#masthead');
+  function onHeader(){ mast.classList.toggle('is-solid', window.scrollY > 40); }
+  onHeader();
+
+  /* mobile drawer */
+  var drawer = $('#drawer');
+  function setDrawer(open){
+    drawer.classList.toggle('is-open', open);
+    drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  $('#menuOpen').addEventListener('click', function(){ setDrawer(true); });
+  $('#menuClose').addEventListener('click', function(){ setDrawer(false); });
+  $$('#drawer nav a').forEach(function(a){ a.addEventListener('click', function(){ setDrawer(false); }); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setDrawer(false); });
+
+  /* reveal on scroll */
+  var rvs = $$('.rv');
+  if (reduce || !('IntersectionObserver' in window)) {
+    rvs.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
+    rvs.forEach(function(el){ io.observe(el); });
+  }
+
+  /* hero parallax */
+  var layers = $$('.hero-art .layer');
+  var ticking = false;
+  function parallax(){
+    var y = window.scrollY;
+    if (y < window.innerHeight * 1.2) {
+      layers.forEach(function(l){
+        var d = parseFloat(l.getAttribute('data-depth')) || 0;
+        l.style.transform = 'translate3d(0,' + (y * d).toFixed(1) + 'px,0)';
+      });
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    onHeader();
+    if (!reduce && !ticking) { ticking = true; requestAnimationFrame(parallax); }
+  }, { passive: true });
+
+  /* wardrobe rack */
+  var rack = $('#rack');
+  var looks = $$('.look', rack);
+  var bar = $('#rackBar');
+  $('#rackTotal').textContent = String(looks.length).padStart(2, '0');
+  function step(){ return looks[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(rack).columnGap) || 20); }
+  function updateRack(){
+    var max = rack.scrollWidth - rack.clientWidth;
+    var p = max > 0 ? rack.scrollLeft / max : 0;
+    var visible = rack.clientWidth / rack.scrollWidth;
+    bar.style.width = Math.min(100, (visible + p * (1 - visible)) * 100).toFixed(1) + '%';
+    var idx = Math.min(looks.length, Math.round(rack.scrollLeft / step()) + 1);
+    $('#rackNow').textContent = String(idx).padStart(2, '0');
+  }
+  rack.addEventListener('scroll', updateRack, { passive: true });
+  window.addEventListener('resize', updateRack);
+  updateRack();
+  $('#rackPrev').addEventListener('click', function(){ rack.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }); });
+  $('#rackNext').addEventListener('click', function(){ rack.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }); });
+  rack.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight') { e.preventDefault(); rack.scrollBy({ left: step(), behavior: 'smooth' }); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); rack.scrollBy({ left: -step(), behavior: 'smooth' }); }
+  });
+
+  /* mouse drag scrolling (touch uses native scroll) */
+  var drag = { on: false, x: 0, left: 0, moved: 0 };
+  rack.addEventListener('pointerdown', function(e){
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    if (e.target.closest('.sw')) return;
+    drag.on = true; drag.x = e.clientX; drag.left = rack.scrollLeft; drag.moved = 0;
+  });
+  window.addEventListener('pointermove', function(e){
+    if (!drag.on) return;
+    var dx = e.clientX - drag.x;
+    drag.moved = Math.max(drag.moved, Math.abs(dx));
+    if (drag.moved > 4) rack.classList.add('dragging');
+    rack.scrollLeft = drag.left - dx;
+  });
+  window.addEventListener('pointerup', function(){
+    if (!drag.on) return;
+    drag.on = false;
+    if (rack.classList.contains('dragging')) {
+      var target = Math.round(rack.scrollLeft / step()) * step();
+      rack.classList.remove('dragging');
+      rack.scrollTo({ left: target, behavior: reduce ? 'auto' : 'smooth' });
+    }
+  });
+
+  /* swatches recolor silhouettes */
+  $$('.look').forEach(function(look){
+    var sws = $$('.sw', look);
+    sws.forEach(function(sw){
+      sw.addEventListener('click', function(){
+        sws.forEach(function(s){ s.classList.remove('on'); });
+        sw.classList.add('on');
+        look.style.setProperty('--c', getComputedStyle(sw).getPropertyValue('--s').trim());
+      });
+    });
+  });
+
+  /* weekday / weekend toggle */
+  var toggle = $('#dayToggle');
+  var prices = $$('.price');
+  function fmt(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function tween(el, to){
+    var from = parseInt(el.textContent.replace(/[^0-9]/g, ''), 10) || to;
+    if (reduce || from === to) { el.textContent = fmt(to); return; }
+    var t0 = null, dur = 650;
+    function frame(t){
+      if (!t0) t0 = t;
+      var k = Math.min(1, (t - t0) / dur);
+      var e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(from + (to - from) * e);
+      if (k < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  $$('button', toggle).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var day = btn.getAttribute('data-day');
+      $$('button', toggle).forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      toggle.classList.toggle('weekend', day === 'weekend');
+      prices.forEach(function(p){ tween(p, parseInt(p.getAttribute('data-' + day), 10)); });
+    });
+  });
+
+  /* membership card light follows pointer */
+  if (finePointer && !reduce) {
+    $$('.mcard').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        card.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+        card.style.transform = 'translateY(-8px) perspective(900px) rotateX(' + ((0.5 - y) * 6).toFixed(2) + 'deg) rotateY(' + ((x - 0.5) * 8).toFixed(2) + 'deg)';
+      });
+      card.addEventListener('pointerleave', function(){ card.style.transform = ''; });
+    });
+  }
+
+  /* voices rotation */
+  var quotes = $$('#quotes .quote');
+  var dots = $$('#qDots button');
+  var qi = 0, qTimer = null;
+  function showQuote(i){
+    qi = (i + quotes.length) % quotes.length;
+    quotes.forEach(function(q, n){ q.classList.toggle('on', n === qi); });
+    dots.forEach(function(d, n){ d.classList.toggle('on', n === qi); d.setAttribute('aria-selected', n === qi ? 'true' : 'false'); });
+  }
+  function autoQuote(){
+    if (reduce) return;
+    clearInterval(qTimer);
+    qTimer = setInterval(function(){ showQuote(qi + 1); }, 6500);
+  }
+  dots.forEach(function(d, n){ d.addEventListener('click', function(){ showQuote(n); autoQuote(); }); });
+  autoQuote();
+
+  /* reservation form */
+  var form = $('#reserveForm');
+  var dateInput = $('#date');
+  var today = new Date();
+  var iso = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+  dateInput.min = iso;
+  var phone = $('#phone');
+  phone.addEventListener('input', function(){
+    var v = phone.value.replace(/[^0-9]/g, '').slice(0, 12);
+    if (v.length > 7 && v.indexOf('0507') !== 0) v = v.replace(/^(\d{3})(\d{3,4})(\d{0,4}).*/, '$1-$2-$3');
+    else if (v.length > 3 && v.indexOf('0507') !== 0) v = v.replace(/^(\d{3})(\d{0,4})/, '$1-$2');
+    phone.value = v;
+  });
+  function setErr(id, bad){ $(id).classList.toggle('err', bad); return bad; }
+  var toast = $('#toast'), toastTimer = null;
+  function showToast(msg){
+    $('#toastMsg').textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 4200);
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = $('#name').value.trim();
+    var digits = phone.value.replace(/[^0-9]/g, '');
+    var bad1 = setErr('#f-name', name.length < 2);
+    var bad2 = setErr('#f-phone', digits.length < 10);
+    if (bad1 || bad2) {
+      (bad1 ? $('#name') : phone).focus();
+      showToast('표시된 항목을 확인해 주세요.');
+      return;
+    }
+    var pkg = (form.querySelector('input[name="pkg"]:checked') || {}).value || '';
+    var label = { '4H': '4시간 패키지', '6H': '6시간 패키지', 'Night': '새벽·밤샘 패키지', 'Rental': '장비·의류 대여' }[pkg] || '패키지';
+    showToast(name + '님, ' + label + ' 문의가 접수되었습니다. 곧 연락드리겠습니다.');
+    form.reset();
+    dateInput.min = iso;
+  });
+  ['#name', '#phone'].forEach(function(id){
+    $(id).addEventListener('input', function(){ $(id).parentNode.classList.remove('err'); });
+  });
+
+  /* cursor halo + magnetic buttons (desktop only) */
+  if (finePointer && !reduce) {
+    var halo = $('#halo');
+    var mx = -100, my = -100, hx = -100, hy = -100;
+    document.addEventListener('pointermove', function(e){
+      if (e.pointerType !== 'mouse') return;
+      mx = e.clientX; my = e.clientY;
+      halo.classList.add('on');
+    });
+    document.addEventListener('pointerleave', function(){ halo.classList.remove('on'); });
+    (function loop(){
+      hx += (mx - hx) * 0.18; hy += (my - hy) * 0.18;
+      halo.style.transform = 'translate3d(' + hx.toFixed(1) + 'px,' + hy.toFixed(1) + 'px,0)';
+      requestAnimationFrame(loop);
+    })();
+    $$('a, button, .look, input, select, textarea').forEach(function(el){
+      el.addEventListener('pointerenter', function(){ halo.classList.add('big'); });
+      el.addEventListener('pointerleave', function(){ halo.classList.remove('big'); });
+    });
+    $$('.mast-cta, .submit, .wb-ctrl button').forEach(function(el){
+      el.addEventListener('pointermove', function(e){
+        var r = el.getBoundingClientRect();
+        var dx = (e.clientX - (r.left + r.width / 2)) * 0.16;
+        var dy = (e.clientY - (r.top + r.height / 2)) * 0.22;
+        el.style.transform = 'translate(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px)';
+      });
+      el.addEventListener('pointerleave', function(){ el.style.transform = ''; });
+    });
+  }
+})();
+</script>
+</body>
+</html>

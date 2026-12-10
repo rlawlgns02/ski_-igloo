@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이글루 렌탈샵 — 02 톡톡 팝</title>
+<meta name="description" content="비발디파크 7분, 24시간 열려 있는 이글루 렌탈샵. 리프트+장비+프리미엄 의류 패키지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Dela+Gothic+One&family=Gothic+A1:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#111111; --cream:#FFF3DC; --paper:#FFFBF2; --white:#ffffff;
+  --yellow:#FFE53B; --pink:#FF5FA8; --cyan:#2BD2E2; --lime:#B6F23A; --orange:#FF8A3D; --purple:#A98BFF;
+  --bd:3px solid var(--ink); --sh:6px 6px 0 var(--ink); --sh-sm:4px 4px 0 var(--ink); --r:20px;
+  --display:'Black Han Sans','Dela Gothic One',sans-serif;
+  --num:'Dela Gothic One','Black Han Sans',sans-serif;
+  --body:'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+@supports (overflow-x:clip){html,body{overflow-x:clip}}
+body{font-family:var(--body);color:var(--ink);background-color:var(--cream);
+  background-image:radial-gradient(rgba(17,17,17,.13) 1.2px,transparent 1.4px);background-size:22px 22px;
+  line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+button{font:inherit;color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.num{font-family:var(--num);letter-spacing:-.02em}
+
+/* ---------- 공통 부품 ---------- */
+.card{background:var(--paper);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:26px;position:relative;
+  transition:transform .14s ease,box-shadow .14s ease}
+@media (hover:hover){
+  .press:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+}
+.press:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--display);font-size:19px;line-height:1;
+  padding:15px 24px;border:var(--bd);border-radius:999px;background:var(--yellow);box-shadow:var(--sh-sm);cursor:pointer;
+  text-decoration:none;color:var(--ink);transition:transform .12s,box-shadow .12s;white-space:nowrap}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink);animation:wiggle .35s ease 1}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.pink{background:var(--pink)} .btn.cyan{background:var(--cyan)} .btn.lime{background:var(--lime)}
+.btn.ink{background:var(--ink);color:var(--yellow)} .btn.white{background:var(--white)}
+.btn.sm{font-size:15px;padding:10px 16px}
+@keyframes wiggle{0%,100%{rotate:0deg}25%{rotate:-3deg}75%{rotate:3deg}}
+.sticker{display:inline-block;padding:6px 13px;border:var(--bd);border-radius:10px;background:var(--lime);font-family:var(--display);
+  font-size:15px;line-height:1.2;box-shadow:3px 3px 0 var(--ink);transform:rotate(-4deg)}
+.sticker.r{transform:rotate(5deg)} .sticker.y{background:var(--yellow)} .sticker.p{background:var(--pink)} .sticker.c{background:var(--cyan)} .sticker.w{background:#fff}
+.tag-ex{display:inline-block;font-size:11px;font-weight:800;padding:1px 7px;border:2px solid var(--ink);border-radius:6px;background:#fff;vertical-align:middle;margin-left:4px}
+mark{background:var(--yellow);color:inherit;padding:0 .12em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl-pink{background:var(--pink)} .hl-cyan{background:var(--cyan)} .hl-lime{background:var(--lime)}
+
+section{padding:60px 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:28px}
+.kicker{display:inline-block;font-family:var(--num);font-size:13px;letter-spacing:.08em;background:var(--ink);color:var(--yellow);padding:5px 10px;border-radius:8px;margin-bottom:12px}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,5.8vw,64px);line-height:1.05;letter-spacing:-.01em}
+h3{font-family:var(--display);font-weight:400;font-size:clamp(22px,2.6vw,30px);line-height:1.15}
+.lead{font-size:17px;font-weight:500;max-width:520px}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.c-3{grid-column:span 3}.c-4{grid-column:span 4}.c-5{grid-column:span 5}.c-6{grid-column:span 6}
+.c-7{grid-column:span 7}.c-8{grid-column:span 8}.c-12{grid-column:span 12}
+.bg-yellow{background:var(--yellow)}.bg-pink{background:var(--pink)}.bg-cyan{background:var(--cyan)}
+.bg-lime{background:var(--lime)}.bg-ink{background:var(--ink);color:var(--paper)}.bg-white{background:#fff}.bg-purple{background:var(--purple)}
+
+/* ---------- 시안 목록 링크 ---------- */
+.back-link{position:fixed;left:12px;bottom:12px;z-index:70;font-family:var(--display);font-size:14px;text-decoration:none;
+  background:#fff;border:var(--bd);border-radius:10px;padding:7px 12px;box-shadow:3px 3px 0 var(--ink);transform:rotate(-3deg);transition:transform .15s}
+.back-link:hover{transform:rotate(0deg) translate(2px,2px);box-shadow:1px 1px 0 var(--ink);background:var(--yellow)}
+
+/* ---------- 헤더 ---------- */
+.top{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:var(--bd)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:52px;height:40px;background:var(--cyan);border:var(--bd);border-radius:12px;display:grid;place-items:center;box-shadow:3px 3px 0 var(--ink)}
+.logo-mark svg{width:36px;height:26px}
+.logo-txt b{display:block;font-family:var(--num);font-size:17px;line-height:1.1;letter-spacing:-.01em}
+.logo-txt small{display:block;font-size:12px;font-weight:700;opacity:.75}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a{font-weight:800;font-size:15px;text-decoration:none;padding:8px 12px;border-radius:999px;border:3px solid transparent}
+.nav a:hover{border-color:var(--ink);background:var(--yellow)}
+.top-actions{display:flex;gap:10px;align-items:center}
+.menu-btn{display:none;font-family:var(--display);font-size:16px;background:#fff;border:var(--bd);border-radius:12px;padding:8px 12px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.mnav{display:none}
+
+/* ---------- 마키 ---------- */
+.ticker{background:var(--ink);color:var(--yellow);overflow:hidden;white-space:nowrap;border-bottom:var(--bd)}
+.ticker-track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.ticker-track span{font-family:var(--display);font-size:20px;padding:12px 0;display:inline-flex;align-items:center}
+.ticker-track span i{font-style:normal;color:var(--pink);margin:0 18px}
+.ticker.rev .ticker-track{animation-direction:reverse;animation-duration:36s}
+.tilt-wrap{overflow:hidden;padding:26px 0}
+.tilt-wrap .ticker{width:calc(100% + 60px);margin-left:-30px;transform:rotate(-2deg);background:var(--pink);color:var(--ink);border:var(--bd)}
+.tilt-wrap .ticker-track span i{color:#fff}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- 히어로 ---------- */
+.hero{padding-top:36px}
+.hero-main{padding:34px 34px 30px;overflow:hidden;min-height:440px;display:flex;flex-direction:column;justify-content:space-between}
+.hero-main .sticker{position:absolute;top:18px;right:20px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,8vw,88px);line-height:.98;letter-spacing:-.015em;margin:30px 0 18px}
+.hero h1 .stroke{color:var(--paper);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--pink)}
+.hero h1 .sm-br{display:none}
+.hero-sub{font-size:18px;font-weight:600;max-width:460px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px;align-items:center}
+.doodle-arrow{position:absolute;right:40px;bottom:70px;width:120px;height:90px;pointer-events:none}
+.hero-igloo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.hero-igloo svg{width:100%;height:auto;flex:1}
+.hero-igloo .cap{border-top:var(--bd);background:var(--paper);padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hero-igloo .cap b{font-family:var(--num);font-size:15px}
+.hero-igloo .cap small{font-weight:800;font-size:12px}
+.flake{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(240px)}}
+.stat{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:170px}
+.stat .big{font-family:var(--num);font-size:clamp(48px,6vw,72px);line-height:.95}
+.stat p{font-weight:800;font-size:16px}
+.stat .corner{position:absolute;top:14px;right:16px}
+.clock{font-family:var(--num);font-size:13px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:3px 10px}
+
+/* ---------- 왜 이글루 ---------- */
+.why-tile{min-height:200px;display:flex;flex-direction:column;gap:10px}
+.why-tile .no{font-family:var(--num);font-size:14px;width:44px;height:44px;display:grid;place-items:center;border:var(--bd);border-radius:50%;background:#fff;transform:rotate(-8deg)}
+.why-tile p{font-weight:600}
+.why-tile.hero-why h3{font-size:clamp(28px,3.6vw,44px)}
+.why-tile.hero-why .no{background:var(--yellow);color:var(--ink)}
+.why-tile.hero-why mark{color:var(--ink)}
+.why-ico{position:absolute;right:18px;bottom:16px;width:70px;height:70px;opacity:.95}
+.strike{text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:var(--pink)}
+
+/* ---------- 메뉴판(패키지) ---------- */
+.mode{display:flex;align-items:center;gap:12px;background:#fff;border:var(--bd);border-radius:999px;padding:8px 14px;box-shadow:var(--sh-sm)}
+.mode span{font-family:var(--display);font-size:18px;opacity:.35;transition:opacity .15s}
+body[data-mode="wd"] .mode .m-wd, body[data-mode="we"] .mode .m-we{opacity:1}
+.switch{width:78px;height:40px;border:var(--bd);border-radius:999px;background:var(--cyan);position:relative;cursor:pointer;flex:none}
+.switch::after{content:"";position:absolute;top:2px;left:3px;width:30px;height:30px;border-radius:50%;background:#fff;border:var(--bd);transition:left .2s cubic-bezier(.3,1.6,.5,1)}
+.switch[aria-checked="true"]{background:var(--pink)}
+.switch[aria-checked="true"]::after{left:38px}
+.switch:focus-visible,.chip:focus-visible,.btn:focus-visible,.qchip:focus-visible,.step button:focus-visible{outline:3px dashed var(--ink);outline-offset:4px}
+.tickets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.ticket{display:flex;flex-direction:column;background:var(--tbg,#fff);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);position:relative;transition:transform .14s,box-shadow .14s}
+.ticket-top{padding:22px 22px 18px;flex:1}
+.ticket .badge{position:absolute;top:-16px;right:14px}
+.ticket .t-time{font-family:var(--num);font-size:44px;line-height:1}
+.ticket .t-name{font-family:var(--display);font-size:22px;margin:6px 0 12px}
+.ticket ul{list-style:none;display:grid;gap:6px;font-weight:700;font-size:14px}
+.ticket li::before{content:"✱";margin-right:6px;color:var(--ink)}
+.ticket-cut{position:relative;border-top:3px dashed var(--ink);margin:0 20px}
+.ticket-cut::before,.ticket-cut::after{content:"";position:absolute;top:-17px;width:32px;height:32px;border-radius:50%;background:var(--cream);border:var(--bd)}
+.ticket-cut::before{left:-38px;clip-path:inset(0 0 0 50%)}
+.ticket-cut::after{right:-38px;clip-path:inset(0 50% 0 0)}
+.ticket-stub{padding:16px 22px 20px;display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.ticket-stub small{font-weight:800;font-size:12px;display:block}
+.price{font-family:var(--num);font-size:30px;line-height:1}
+.price em{font-style:normal;font-family:var(--display);font-size:16px;margin-left:2px}
+.pop{animation:pop .35s cubic-bezier(.3,1.8,.5,1)}
+@keyframes pop{0%{transform:scale(.7)}100%{transform:scale(1)}}
+.barcode{width:46px;height:34px;flex:none;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 5px,var(--ink) 5px 6px,transparent 6px 9px);border-radius:3px}
+.side-menu{margin-top:26px}
+.menu-list{list-style:none;display:grid;gap:10px;margin-top:14px}
+.menu-list li{display:flex;align-items:baseline;gap:8px;font-weight:800}
+.menu-list li .dots{flex:1;border-bottom:3px dotted var(--ink);transform:translateY(-4px);min-width:20px}
+.menu-list li .num{font-size:18px}
+.note{font-size:13px;font-weight:700;opacity:.8;margin-top:12px}
+
+/* ---------- 계산기 ---------- */
+.calc-ctrl h3{margin-bottom:6px}
+.pkg-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 22px}
+.pkg-pick label{cursor:pointer}
+.pkg-pick input{position:absolute;opacity:0;pointer-events:none}
+.pkg-pick .opt{display:block;border:var(--bd);border-radius:14px;padding:12px 14px;background:#fff;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s,background .12s}
+.pkg-pick .opt b{font-family:var(--display);font-weight:400;font-size:18px;display:block}
+.pkg-pick .opt small{font-weight:700;font-size:13px}
+.pkg-pick input:checked + .opt{background:var(--yellow);transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.pkg-pick input:focus-visible + .opt{outline:3px dashed var(--ink);outline-offset:3px}
+.steps{display:grid;gap:14px}
+.step-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border:var(--bd);border-radius:14px;padding:12px 14px;background:#fff}
+.step-row b{font-family:var(--display);font-weight:400;font-size:19px}
+.step-row small{display:block;font-weight:700;font-size:12px;opacity:.75}
+.step{display:flex;align-items:center;gap:10px}
+.step button{width:42px;height:42px;border:var(--bd);border-radius:12px;background:var(--cyan);font-family:var(--num);font-size:22px;cursor:pointer;box-shadow:3px 3px 0 var(--ink);line-height:1}
+.step button:active{transform:translate(3px,3px);box-shadow:none}
+.step button:disabled{opacity:.35;cursor:not-allowed}
+.step output{font-family:var(--num);font-size:26px;min-width:44px;text-align:center}
+.crowd{margin-top:16px;display:flex;flex-wrap:wrap;gap:4px;min-height:34px}
+.crowd span{width:28px;height:28px;border:2.5px solid var(--ink);border-radius:50% 50% 8px 8px;background:var(--pc,#fff)}
+.calc-msg{margin-top:12px;font-family:var(--display);font-size:20px}
+.receipt{background:#fff}
+.receipt .r-head{text-align:center;border-bottom:3px dashed var(--ink);padding-bottom:14px;margin-bottom:14px}
+.receipt .r-head b{font-family:var(--num);font-size:20px;display:block}
+.receipt .r-head small{font-weight:700;font-size:12px}
+.r-line{display:flex;justify-content:space-between;gap:10px;font-weight:700;padding:6px 0}
+.r-line span:last-child{font-family:var(--num);white-space:nowrap}
+.r-total{border-top:3px solid var(--ink);margin-top:10px;padding-top:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.r-total b{font-family:var(--display);font-weight:400;font-size:20px}
+.r-total .num{font-size:clamp(28px,3.6vw,38px);line-height:1}
+.nbbang{margin-top:14px;background:var(--lime);border:var(--bd);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;transform:rotate(-1.5deg)}
+.nbbang b{font-family:var(--display);font-weight:400;font-size:18px}
+.nbbang .num{font-size:24px}
+.receipt .barcode{width:100%;height:46px;margin:18px 0 8px}
+.receipt .btn{width:100%;margin-top:10px}
+
+/* ---------- 렌탈 룩 ---------- */
+.look-stage{background:var(--cyan);overflow:hidden;padding:0;display:flex;flex-direction:column;min-height:440px}
+.look-stage svg{width:100%;max-width:360px;margin:10px auto 0;flex:1}
+.look-name{border-top:var(--bd);background:var(--paper);padding:14px 18px}
+.look-name small{font-weight:800;font-size:12px;opacity:.7}
+.look-name b{display:block;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.25}
+#lookSvg{--jk:#FF5FA8;--pt:#111111;--hm:#ffffff;--gl:#FFC83D}
+.lk-jk{fill:var(--jk);transition:fill .25s}.lk-pt{fill:var(--pt);transition:fill .25s}
+.lk-hm{fill:var(--hm);transition:fill .25s}.lk-gl{fill:var(--gl);transition:fill .25s}
+.lk-arm{stroke:var(--jk);transition:stroke .25s}
+.hop{animation:hop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes hop{0%{transform:translateY(0)}40%{transform:translateY(-14px)}100%{transform:translateY(0)}}
+#skier{transform-box:fill-box;transform-origin:50% 100%}
+.part{margin-bottom:20px}
+.part b{font-family:var(--display);font-weight:400;font-size:19px;display:block;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{width:46px;height:46px;border-radius:50%;border:var(--bd);background:var(--c);cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.chip[aria-pressed="true"]{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink);outline:3px solid var(--ink);outline-offset:3px}
+.look-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+
+/* ---------- 강습 · 픽업 ---------- */
+.lesson-list{display:grid;gap:14px;margin-top:18px}
+.lesson{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;border:var(--bd);border-radius:16px;padding:14px 16px;background:#fff}
+.lesson .ic{width:52px;height:52px;border:var(--bd);border-radius:14px;display:grid;place-items:center;font-family:var(--num);font-size:16px}
+.lesson b{font-family:var(--display);font-weight:400;font-size:19px;display:block}
+.lesson small{font-weight:700;font-size:13px;opacity:.8}
+.lesson .num{font-size:18px;white-space:nowrap;text-align:right}
+.pickup-steps{list-style:none;counter-reset:s;display:grid;gap:12px;margin-top:16px}
+.pickup-steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;font-weight:700}
+.pickup-steps li::before{content:counter(s);flex:none;width:34px;height:34px;display:grid;place-items:center;font-family:var(--num);background:#fff;border:var(--bd);border-radius:50%}
+.bus{width:150px;margin:6px 0 0 auto}
+.bus-move{animation:drive 2.4s ease-in-out infinite alternate}
+@keyframes drive{from{transform:translateX(-8px)}to{transform:translateX(8px)}}
+
+/* ---------- 인스타 이벤트 ---------- */
+.event{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;background:var(--yellow);overflow:hidden;padding:36px}
+.event h2{font-size:clamp(34px,5.4vw,62px)}
+.event .past{display:inline-block;margin-bottom:14px}
+.event p{font-weight:600;font-size:17px;margin:14px 0 20px;max-width:520px}
+.polaroid{background:#fff;border:var(--bd);border-radius:12px;padding:12px 12px 16px;box-shadow:var(--sh);transform:rotate(4deg);max-width:300px;margin:0 auto;width:100%}
+.polaroid .ph{aspect-ratio:1/1;border:var(--bd);border-radius:8px;background:linear-gradient(160deg,var(--cyan),#7FE7F0);overflow:hidden}
+.polaroid .ph svg{width:100%;height:100%}
+.polaroid .cap{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-weight:800;font-size:14px}
+.heart{color:var(--pink);font-size:22px;cursor:pointer;background:none;border:0;line-height:1}
+.star-doodle{position:absolute;width:70px;height:70px;top:16px;right:24px;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- FAQ 채팅 ---------- */
+.chat{padding:0;overflow:hidden;background:#fff}
+.chat-top{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:var(--bd);background:var(--cyan)}
+.chat-top .ava{width:44px;height:44px;border:var(--bd);border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.chat-top .ava svg{width:30px;height:22px}
+.chat-top b{font-family:var(--display);font-weight:400;font-size:19px;display:block;line-height:1.2}
+.chat-top small{font-weight:800;font-size:12px;display:flex;align-items:center;gap:6px}
+.chat-top small::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lime);border:2px solid var(--ink)}
+.chat-top .btn{margin-left:auto}
+.chat-log{height:380px;overflow-y:auto;padding:20px 18px;display:flex;flex-direction:column;gap:12px;
+  background:#EFFCFD;background-image:radial-gradient(rgba(17,17,17,.08) 1.2px,transparent 1.4px);background-size:18px 18px}
+.msg{max-width:min(82%,560px);padding:11px 15px;border:var(--bd);border-radius:18px;box-shadow:3px 3px 0 var(--ink);font-weight:600;line-height:1.55;animation:msgIn .25s ease-out}
+.msg.me{align-self:flex-end;background:var(--yellow);border-bottom-right-radius:5px}
+.msg.shop{align-self:flex-start;background:#fff;border-bottom-left-radius:5px}
+.msg.typing{display:flex;gap:5px;padding:14px 16px}
+.msg.typing i{width:8px;height:8px;border-radius:50%;background:var(--ink);animation:blink 1s infinite}
+.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}
+@keyframes blink{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.chat-quick{border-top:var(--bd);padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px;background:var(--paper)}
+.chat-quick p{width:100%;font-weight:800;font-size:13px}
+.qchip{font-weight:800;font-size:14px;border:2.5px solid var(--ink);border-radius:999px;padding:7px 13px;background:#fff;cursor:pointer;box-shadow:2px 2px 0 var(--ink);text-align:left}
+.qchip:hover{background:var(--pink)}
+.qchip.used{opacity:.4;text-decoration:line-through;cursor:default;box-shadow:none}
+
+/* ---------- 문의 · 오시는 길 ---------- */
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:800;font-size:14px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;font-weight:600;border:var(--bd);border-radius:12px;padding:12px 14px;background:#fff;color:var(--ink);transition:box-shadow .12s}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;box-shadow:4px 4px 0 var(--pink)}
+.form .btn{grid-column:1/-1;justify-self:start}
+.form-note{grid-column:1/-1;font-size:13px;font-weight:700;opacity:.75}
+.map{border:var(--bd);border-radius:16px;overflow:hidden;background:var(--lime);margin:16px 0}
+.map svg{width:100%;height:auto}
+.addr{font-family:var(--display);font-size:21px;line-height:1.35}
+.visit-meta{list-style:none;display:grid;gap:6px;margin:12px 0 16px;font-weight:700}
+.visit-meta li b{display:inline-block;min-width:64px;font-weight:900}
+.visit-btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ---------- 전화 ---------- */
+.call{text-align:center;padding:72px 24px 48px;overflow:hidden}
+.call h2{color:var(--yellow)}
+.call p{font-weight:700;margin:12px auto 28px;max-width:460px;color:var(--paper)}
+.call-big{display:inline-flex;align-items:center;gap:14px;font-family:var(--num);font-size:clamp(19px,5.4vw,60px);line-height:1;white-space:nowrap;
+  background:var(--yellow);color:var(--ink);border:var(--bd);border-radius:999px;padding:20px 34px;text-decoration:none;
+  box-shadow:8px 8px 0 var(--pink);animation:ring 3.2s ease-in-out infinite;max-width:100%}
+.call-big svg{width:1em;height:1em;flex:none}
+.call-big:hover{background:var(--pink);box-shadow:8px 8px 0 var(--yellow)}
+@keyframes ring{0%,86%,100%{rotate:0deg}88%{rotate:-4deg}90%{rotate:4deg}92%{rotate:-4deg}94%{rotate:3deg}96%{rotate:0deg}}
+.call-sub{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:26px}
+.call .sticker{position:absolute}
+
+/* ---------- 푸터 ---------- */
+footer{padding:40px 0 90px;border-top:var(--bd);background:var(--paper)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.foot p{font-weight:600;font-size:14px}
+.disclaimer{margin-top:24px;border:var(--bd);border-radius:14px;background:var(--yellow);padding:12px 16px;font-weight:800;font-size:14px;box-shadow:var(--sh-sm)}
+
+/* ---------- 토스트 · 파티클 ---------- */
+.toast{position:fixed;left:50%;bottom:22px;z-index:90;transform:translate(-50%,170%);background:var(--ink);color:var(--yellow);
+  font-weight:800;border:var(--bd);border-color:var(--yellow);border-radius:14px;padding:13px 18px;box-shadow:5px 5px 0 var(--pink);
+  transition:transform .3s cubic-bezier(.3,1.5,.5,1);max-width:calc(100vw - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0)}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:80}
+.bit{position:absolute;font-size:18px;line-height:1;-webkit-text-stroke:1px var(--ink);transform:translate(-50%,-50%);animation:fly .9s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes fly{to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(var(--rot));opacity:0}}
+
+/* ---------- 반응형 ---------- */
+@media (max-width:1100px){
+  .tickets{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav a{padding:8px 8px;font-size:14px}
+}
+@media (max-width:960px){
+  .c-3,.c-4{grid-column:span 6}
+  .c-5,.c-6,.c-7,.c-8{grid-column:span 12}
+  .md-full{grid-column:span 12}
+  .nav,.top-actions .btn{display:none}
+  .menu-btn{display:inline-block}
+  .mnav{display:none;border-top:var(--bd);background:var(--yellow)}
+  .mnav.open{display:grid;grid-template-columns:repeat(2,1fr)}
+  .mnav a{font-family:var(--display);font-size:18px;text-decoration:none;padding:14px 20px;border-bottom:2px solid var(--ink)}
+  .mnav a:nth-child(odd){border-right:2px solid var(--ink)}
+  .event{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  section{padding:42px 0}
+  .bento{gap:16px}
+  .bento>*{grid-column:span 12}
+  .card{padding:20px;box-shadow:5px 5px 0 var(--ink)}
+  .hero-main{padding:24px 20px;min-height:0}
+  .hero h1 .sm-br{display:inline}
+  .hero h1{margin-top:44px}
+  .hero-main .sticker{top:14px;right:14px}
+  .doodle-arrow{display:none}
+  .tickets{grid-template-columns:1fr}
+  .pkg-pick{grid-template-columns:1fr 1fr;gap:10px}
+  .pkg-pick .opt{padding:10px}
+  .pkg-pick .opt b{font-size:16px}
+  .form{grid-template-columns:1fr}
+  .lesson{grid-template-columns:auto 1fr}
+  .lesson .num{grid-column:2;text-align:left}
+  .event{padding:24px 20px}
+  .star-doodle{width:48px;height:48px}
+  .chat-log{height:340px}
+  .hero-igloo,.look-stage,.chat{padding:0}
+  .call{padding:64px 14px 36px}
+  .call-big{padding:14px 16px;gap:8px}
+  .top-in{height:64px}
+  .logo-txt small{display:none}
+  .ticker-track span{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body data-mode="wd">
+
+<!-- 아이콘 스프라이트 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="igloo" viewBox="0 0 48 32">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 29 A20 20 0 0 1 44 29 Z"/>
+      <path d="M6 21H18M30 21H42M11 14H37"/>
+      <path d="M18 29v-6a6 6 0 0 1 12 0v6"/>
+      <path d="M12 21v8M36 21v8M24 14V9"/>
+    </g>
+  </symbol>
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/>
+  </symbol>
+</svg>
+
+<a class="back-link" href="../../index.html">← 시안 목록</a>
+
+<!-- ===== 헤더 ===== -->
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top" aria-label="이글루 렌탈샵 홈">
+      <span class="logo-mark"><svg aria-hidden="true"><use href="#igloo"/></svg></span>
+      <span class="logo-txt"><b>IGLOO_RENTAL</b><small>비발디파크 이글루 렌탈샵</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#price">메뉴판</a>
+      <a href="#calc">N빵 계산</a>
+      <a href="#look">렌탈 룩</a>
+      <a href="#lesson">강습·픽업</a>
+      <a href="#faq">물어보기</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <div class="top-actions">
+      <a class="btn pink sm" href="tel:01079274366" data-burst>전화하기</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" id="menuBtn">메뉴 ☰</button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="모바일 메뉴">
+    <a href="#price">메뉴판</a><a href="#calc">N빵 계산</a><a href="#look">렌탈 룩</a>
+    <a href="#lesson">강습·픽업</a><a href="#faq">물어보기</a><a href="#visit">오시는 길</a>
+  </nav>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>24시간 OPEN<i>✱</i>ALL 프리미엄 의류<i>✱</i>평일 셔틀 고객 무료픽업<i>✱</i>리프트+장비+의류 한 방에<i>✱</i>신상·특수 장비<i>✱</i>비발디파크 차로 7분<i>✱</i>스키·보드 강습<i>✱</i></span>
+    <span>24시간 OPEN<i>✱</i>ALL 프리미엄 의류<i>✱</i>평일 셔틀 고객 무료픽업<i>✱</i>리프트+장비+의류 한 방에<i>✱</i>신상·특수 장비<i>✱</i>비발디파크 차로 7분<i>✱</i>스키·보드 강습<i>✱</i></span>
+  </div>
+</div>
+
+<main id="top">
+<!-- ===== 히어로 ===== -->
+<section class="hero">
+  <div class="wrap bento">
+    <div class="card hero-main c-8">
+      <span class="sticker y">26/27 시즌 영업중!</span>
+      <div>
+        <h1>몸만 와,<br>나머진 <br class="sm-br"><span class="stroke">이글루가</span><br>다 해줄게!</h1>
+        <p class="hero-sub">비발디파크에서 차로 7분, 24시간 불 켜진 렌탈샵. 리프트권·장비·<mark>프리미엄 의류</mark>까지 한 번에 입혀서 보내드려요.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="#price" data-burst>오늘의 메뉴판 보기 →</a>
+        <a class="btn white" href="tel:01079274366" data-burst>📞 010-7927-4366</a>
+      </div>
+      <svg class="doodle-arrow" viewBox="0 0 120 90" aria-hidden="true">
+        <path d="M110 8 C 80 10, 96 50, 64 46 C 40 44, 46 20, 30 34 C 18 46, 26 66, 14 78" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+        <path d="M6 66 L14 80 L28 72" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="card hero-igloo c-4 bg-cyan press" aria-label="이글루 일러스트">
+      <svg viewBox="0 0 300 230" role="img" aria-label="설산 아래 이글루">
+        <path d="M0 150 L68 72 L108 112 L160 40 L230 130 L262 98 L300 136 V230 H0Z" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M142 62 L160 40 L178 64 L168 58 L160 66 L152 58Z" fill="#2BD2E2" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M0 178 Q150 150 300 178 V230 H0Z" fill="#FFFBF2" stroke="#111" stroke-width="3"/>
+        <path d="M80 190 A70 70 0 0 1 220 190 Z" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M83.5 168H130M170 168H216.5M95.6 146H204.4M119.5 127H180.5" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+        <path d="M105 168V190M195 168V190M118 146V168M182 146V168M140 127V146M160 127V146" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+        <path d="M130 190V170A20 20 0 0 1 170 170V190Z" fill="#111"/>
+        <rect x="22" y="150" width="54" height="30" rx="6" fill="#FF5FA8" stroke="#111" stroke-width="3" transform="rotate(-6 49 165)"/>
+        <text x="49" y="171" text-anchor="middle" font-family="Dela Gothic One, sans-serif" font-size="15" fill="#111" transform="rotate(-6 49 165)">24H</text>
+        <path d="M48 180V200" stroke="#111" stroke-width="3"/>
+        <g fill="#fff" stroke="#111" stroke-width="1.5">
+          <circle class="flake" cx="30" cy="10" r="4" style="animation-duration:6s"/>
+          <circle class="flake" cx="90" cy="0" r="3" style="animation-duration:7.5s;animation-delay:-2s"/>
+          <circle class="flake" cx="140" cy="5" r="4.5" style="animation-duration:5.5s;animation-delay:-4s"/>
+          <circle class="flake" cx="210" cy="0" r="3" style="animation-duration:8s;animation-delay:-1s"/>
+          <circle class="flake" cx="260" cy="8" r="4" style="animation-duration:6.5s;animation-delay:-3s"/>
+          <circle class="flake" cx="285" cy="0" r="2.5" style="animation-duration:7s;animation-delay:-5s"/>
+        </g>
+      </svg>
+      <div class="cap"><b>IGLOO_RENTAL</b><small>since 2023.11.29</small></div>
+    </div>
+
+    <div class="card stat c-4 bg-yellow press">
+      <span class="corner clock" id="nowClock">지금 --:--</span>
+      <span class="big">24H</span>
+      <p>새벽 첫 리프트 전에도, 야간 끝나고 밤 12시에도. 시즌 내내 불 안 꺼져요.</p>
+    </div>
+    <div class="card stat c-4 bg-pink press">
+      <span class="corner sticker w r">가깝다</span>
+      <span class="big">7분</span>
+      <p>비발디파크에서 차로 약 7분. 빌리고 바로 슬로프 직행.</p>
+    </div>
+    <div class="card stat c-4 bg-lime press md-full">
+      <span class="corner sticker y">평일 한정</span>
+      <span class="big">0원</span>
+      <p>평일 셔틀버스 타고 오는 고객은 픽업비 무료. 전화만 주세요.</p>
+    </div>
+  </div>
+</section>
+
+<div class="tilt-wrap" aria-hidden="true">
+  <div class="ticker rev">
+    <div class="ticker-track">
+      <span>일반의류 없음<i>★</i>사진 잘 나오는 옷만<i>★</i>사이즈 맞춰 빠르게<i>★</i>새벽·밤샘 패키지<i>★</i>친구랑 오면 더 재밌음<i>★</i>@igloo_vivaldi<i>★</i></span>
+      <span>일반의류 없음<i>★</i>사진 잘 나오는 옷만<i>★</i>사이즈 맞춰 빠르게<i>★</i>새벽·밤샘 패키지<i>★</i>친구랑 오면 더 재밌음<i>★</i>@igloo_vivaldi<i>★</i></span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 왜 이글루 ===== -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">WHY IGLOO</span><h2>이글루가 다른 이유,<br>딱 6개만 말할게</h2></div>
+      <p class="lead">23-24 시즌에 문 연 신상 렌탈샵이라 장비도 옷도 아직 반짝반짝해요.</p>
+    </div>
+    <div class="bento">
+      <div class="card why-tile hero-why c-6 bg-ink press">
+        <span class="no">01</span>
+        <h3><span class="strike">일반 의류</span>? 우린 그런 거 없어.<br><mark>ALL 프리미엄 의류</mark></h3>
+        <p>렌탈복 특유의 '빌린 티' 안 나게, 전 품목을 프리미엄 라인으로만 채웠어요. 리프트에서 셀카 찍어도 당당하게.</p>
+      </div>
+      <div class="card why-tile c-3 bg-cyan press">
+        <span class="no">02</span>
+        <h3>신상 + 특수 장비</h3>
+        <p>매 시즌 새로 들인 장비에, 찾기 힘든 특수 장비까지.</p>
+      </div>
+      <div class="card why-tile c-3 press">
+        <span class="no">03</span>
+        <h3>빠른 렌탈</h3>
+        <p>사이즈 재고 기다리느라 줄 서는 시간, 최소로 줄였어요.</p>
+        <svg class="why-ico" viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="39" r="24" fill="#FFE53B" stroke="#111" stroke-width="3"/><path d="M35 39V25M35 39l9 6M29 10h12M35 10v5" stroke="#111" stroke-width="3" stroke-linecap="round"/></svg>
+      </div>
+      <div class="card why-tile c-4 bg-lime press">
+        <span class="no">04</span>
+        <h3>리프트+장비+의류<br>한 방에 최저가</h3>
+        <p>따로 사면 손해. 패키지로 묶어서 지갑 지켜드림.</p>
+      </div>
+      <div class="card why-tile c-4 bg-pink press">
+        <span class="no">05</span>
+        <h3>평일 무료 픽업</h3>
+        <p>평일에 셔틀버스로 오는 뚜벅이 고객은 저희가 모시러 가요.</p>
+      </div>
+      <div class="card why-tile c-4 bg-yellow press md-full">
+        <span class="no">06</span>
+        <h3>강습까지 원스톱</h3>
+        <p>스키·보드 처음이어도 OK. 렌탈하면서 강습까지 같이 잡아요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 메뉴판 ===== -->
+<section id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">TODAY'S MENU</span><h2>오늘의 메뉴판</h2>
+        <p class="note">리프트 타임패스 + 장비 + 프리미엄 의류 · 25/26 시즌 기준, 변동 가능</p></div>
+      <div class="mode" role="group" aria-label="주중 주말 요금 전환">
+        <span class="m-wd">주중</span>
+        <button class="switch" type="button" role="switch" aria-checked="false" aria-label="주말 요금 보기" data-mode-switch></button>
+        <span class="m-we">주말</span>
+      </div>
+    </div>
+
+    <div class="tickets">
+      <article class="ticket press" style="--tbg:#fff">
+        <span class="badge sticker c">가성비 픽</span>
+        <div class="ticket-top">
+          <div class="t-time">4H</div>
+          <div class="t-name">4시간 패키지</div>
+          <ul><li>리프트 4시간 타임패스</li><li>스키 or 보드 장비</li><li>프리미엄 상·하의</li></ul>
+        </div>
+        <div class="ticket-cut"></div>
+        <div class="ticket-stub">
+          <div><small class="mode-label">주중 1인</small><span class="price"><span data-wd="69000" data-we="77000">69,000</span><em>원</em></span></div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+      <article class="ticket press" style="--tbg:var(--yellow)">
+        <span class="badge sticker p r">BEST ★</span>
+        <div class="ticket-top">
+          <div class="t-time">6H</div>
+          <div class="t-name">6시간 패키지</div>
+          <ul><li>리프트 6시간 타임패스</li><li>스키 or 보드 장비</li><li>프리미엄 상·하의</li></ul>
+        </div>
+        <div class="ticket-cut"></div>
+        <div class="ticket-stub">
+          <div><small class="mode-label">주중 1인</small><span class="price"><span data-wd="83000" data-we="92000">83,000</span><em>원</em></span></div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+      <article class="ticket press" style="--tbg:var(--cyan)">
+        <span class="badge sticker w">새벽 런</span>
+        <div class="ticket-top">
+          <div class="t-time">DAWN</div>
+          <div class="t-name">새벽 패키지 <span class="tag-ex">예시</span></div>
+          <ul><li>새벽 타임 리프트</li><li>스키 or 보드 장비</li><li>프리미엄 상·하의</li></ul>
+        </div>
+        <div class="ticket-cut"></div>
+        <div class="ticket-stub">
+          <div><small class="mode-label">주중 1인</small><span class="price"><span data-wd="59000" data-we="65000">59,000</span><em>원*</em></span></div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+      <article class="ticket press" style="--tbg:var(--purple)">
+        <span class="badge sticker y r">밤샘 각</span>
+        <div class="ticket-top">
+          <div class="t-time">NIGHT</div>
+          <div class="t-name">밤샘 패키지 <span class="tag-ex">예시</span></div>
+          <ul><li>야간 + 심야 리프트</li><li>스키 or 보드 장비</li><li>프리미엄 상·하의</li></ul>
+        </div>
+        <div class="ticket-cut"></div>
+        <div class="ticket-stub">
+          <div><small class="mode-label">주중 1인</small><span class="price"><span data-wd="89000" data-we="98000">89,000</span><em>원*</em></span></div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+    </div>
+
+    <div class="bento side-menu">
+      <div class="card c-7 press">
+        <h3>단품 메뉴 (사이드)</h3>
+        <ul class="menu-list">
+          <li>고글 대여<span class="dots"></span><span class="num">5,000원</span></li>
+          <li>장비만 (스키 or 보드 세트) <span class="tag-ex">예시</span><span class="dots"></span><span class="num">35,000원</span></li>
+          <li>프리미엄 의류만 (상·하의) <span class="tag-ex">예시</span><span class="dots"></span><span class="num">30,000원</span></li>
+          <li>헬멧 <span class="tag-ex">예시</span><span class="dots"></span><span class="num">10,000원</span></li>
+        </ul>
+        <p class="note">* 표시·'예시' 항목은 목업용 예시 금액이에요. 정확한 요금은 매장에 물어봐 주세요.</p>
+      </div>
+      <div class="card c-5 bg-pink press">
+        <span class="sticker y">꿀팁</span>
+        <h3 style="margin-top:14px">주말은 미리 연락이 국룰</h3>
+        <p style="font-weight:700;margin-top:8px">방문 시간이랑 키·발 사이즈를 미리 보내주면 도착하자마자 입고 나갈 수 있게 세팅해 둬요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 계산기 ===== -->
+<section id="calc">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">N-BBANG CALC</span><h2>친구 몇 명이랑 와?</h2></div>
+      <p class="lead">패키지 고르고 인원만 누르면 총액이랑 1인당 N빵 금액이 바로 나와요. 단톡방에 그대로 캡처 ㄱㄱ.</p>
+    </div>
+    <div class="bento">
+      <div class="card calc-ctrl c-7">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <h3>1. 패키지 고르기</h3>
+          <div class="mode" role="group" aria-label="주중 주말 요금 전환">
+            <span class="m-wd">주중</span>
+            <button class="switch" type="button" role="switch" aria-checked="false" aria-label="주말 요금 보기" data-mode-switch></button>
+            <span class="m-we">주말</span>
+          </div>
+        </div>
+        <div class="pkg-pick" role="radiogroup" aria-label="패키지 선택">
+          <label><input type="radio" name="pkg" value="p4"><span class="opt"><b>4시간</b><small data-wd="69000" data-we="77000">69,000</small><small>원</small></span></label>
+          <label><input type="radio" name="pkg" value="p6" checked><span class="opt"><b>6시간 ★</b><small data-wd="83000" data-we="92000">83,000</small><small>원</small></span></label>
+          <label><input type="radio" name="pkg" value="dawn"><span class="opt"><b>새벽*</b><small data-wd="59000" data-we="65000">59,000</small><small>원</small></span></label>
+          <label><input type="radio" name="pkg" value="night"><span class="opt"><b>밤샘*</b><small data-wd="89000" data-we="98000">89,000</small><small>원</small></span></label>
+        </div>
+        <h3 style="margin-bottom:14px">2. 인원 · 옵션</h3>
+        <div class="steps">
+          <div class="step-row">
+            <div><b>같이 가는 사람</b><small>나 포함, 최대 20명</small></div>
+            <div class="step"><button type="button" data-step="people" data-delta="-1" aria-label="인원 줄이기">−</button><output id="peopleOut">4</output><button type="button" data-step="people" data-delta="1" aria-label="인원 늘리기" data-burst>+</button></div>
+          </div>
+          <div class="step-row">
+            <div><b>고글 대여</b><small>1개 5,000원 · 인원수까지</small></div>
+            <div class="step"><button type="button" data-step="goggle" data-delta="-1" aria-label="고글 줄이기">−</button><output id="goggleOut">0</output><button type="button" data-step="goggle" data-delta="1" aria-label="고글 늘리기">+</button></div>
+          </div>
+        </div>
+        <div class="crowd" id="crowd" aria-hidden="true"></div>
+        <p class="calc-msg" id="calcMsg">딱 차 한 대 각!</p>
+      </div>
+
+      <div class="card receipt c-5">
+        <div class="r-head"><b>IGLOO_RENTAL</b><small>예상 영수증 · <span id="rMode">주중</span> 기준</small></div>
+        <div class="r-line"><span id="rPkg">6시간 패키지 × 4</span><span id="rPkgSum">332,000원</span></div>
+        <div class="r-line"><span id="rGog">고글 × 0</span><span id="rGogSum">0원</span></div>
+        <div class="r-line"><span>픽업 (평일 셔틀 고객)</span><span>0원</span></div>
+        <div class="r-total"><b>합계</b><span class="num" id="rTotal">332,000원</span></div>
+        <div class="nbbang"><b>1인당 N빵</b><span class="num" id="rPer">83,000원</span></div>
+        <div class="barcode" aria-hidden="true"></div>
+        <p class="note">* 예상 금액이에요. 실제 결제 금액은 현장 상황·시즌 요금에 따라 달라질 수 있어요.</p>
+        <button class="btn pink" type="button" id="calcToForm" data-burst>이 구성으로 문의 남기기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 렌탈 룩 ===== -->
+<section id="look">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">TODAY'S LOOK</span><h2>오늘의 렌탈 룩<br>골라보기</h2></div>
+      <p class="lead">컬러 칩 눌러서 슬로프 위 내 모습 미리보기. 친구들이랑 깔맞춤 정하기 딱 좋음.</p>
+    </div>
+    <div class="bento">
+      <div class="card look-stage c-5">
+        <svg id="lookSvg" viewBox="0 0 200 260" role="img" aria-label="선택한 색으로 옷을 입은 스키어">
+          <g fill="#fff" opacity=".9"><circle cx="24" cy="30" r="4"/><circle cx="176" cy="50" r="5"/><circle cx="40" cy="120" r="3"/><circle cx="168" cy="150" r="3.5"/><circle cx="20" cy="200" r="4"/></g>
+          <path d="M0 236 Q100 222 200 236 V260 H0Z" fill="#fff" stroke="#111" stroke-width="3"/>
+          <g id="skier">
+            <line x1="50" y1="138" x2="38" y2="234" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+            <line x1="150" y1="138" x2="162" y2="234" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+            <line x1="74" y1="90" x2="50" y2="138" stroke="#111" stroke-width="22" stroke-linecap="round"/>
+            <line x1="126" y1="90" x2="150" y2="138" stroke="#111" stroke-width="22" stroke-linecap="round"/>
+            <line class="lk-arm" x1="74" y1="90" x2="50" y2="138" stroke-width="15" stroke-linecap="round"/>
+            <line class="lk-arm" x1="126" y1="90" x2="150" y2="138" stroke-width="15" stroke-linecap="round"/>
+            <circle cx="50" cy="140" r="9" fill="#111"/><circle cx="150" cy="140" r="9" fill="#111"/>
+            <path class="lk-pt" d="M74 140 H126 L130 210 H106 L100 172 L94 210 H70 Z" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+            <rect class="lk-jk" x="70" y="76" width="60" height="72" rx="16" stroke="#111" stroke-width="3"/>
+            <path d="M100 80V144" stroke="#111" stroke-width="2.5"/>
+            <path d="M72 128H128" stroke="#111" stroke-width="2.5" opacity=".5"/>
+            <rect x="68" y="208" width="28" height="16" rx="5" fill="#111"/>
+            <rect x="104" y="208" width="28" height="16" rx="5" fill="#111"/>
+            <rect x="56" y="224" width="44" height="9" rx="4.5" fill="#FFE53B" stroke="#111" stroke-width="2.5"/>
+            <rect x="100" y="224" width="44" height="9" rx="4.5" fill="#FFE53B" stroke="#111" stroke-width="2.5"/>
+            <circle cx="100" cy="56" r="21" fill="#FFD9B8" stroke="#111" stroke-width="3"/>
+            <path d="M93 67 Q100 73 107 67" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="lk-hm" d="M76 54 C76 26 124 26 124 54 Z" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="76" y="47" width="48" height="5" fill="#111"/>
+            <rect class="lk-gl" x="80" y="44" width="40" height="15" rx="7.5" stroke="#111" stroke-width="3"/>
+            <path d="M86 49 L92 49" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <div class="look-name" aria-live="polite"><small>오늘의 룩 이름</small><b id="lookName">핫핑크 자켓 × 블랙 팬츠 — 인스타 피드 찢는 룩</b></div>
+      </div>
+
+      <div class="card c-7">
+        <div class="part"><b>자켓</b><div class="chips" data-group="jk">
+          <button class="chip" type="button" style="--c:#FF5FA8" data-part="jk" data-color="#FF5FA8" data-name="핫핑크" aria-pressed="true" aria-label="자켓 핫핑크"></button>
+          <button class="chip" type="button" style="--c:#FFE53B" data-part="jk" data-color="#FFE53B" data-name="형광옐로" aria-pressed="false" aria-label="자켓 형광옐로"></button>
+          <button class="chip" type="button" style="--c:#2BD2E2" data-part="jk" data-color="#2BD2E2" data-name="이글루 시안" aria-pressed="false" aria-label="자켓 시안"></button>
+          <button class="chip" type="button" style="--c:#B6F23A" data-part="jk" data-color="#B6F23A" data-name="라임" aria-pressed="false" aria-label="자켓 라임"></button>
+          <button class="chip" type="button" style="--c:#A98BFF" data-part="jk" data-color="#A98BFF" data-name="라벤더" aria-pressed="false" aria-label="자켓 라벤더"></button>
+          <button class="chip" type="button" style="--c:#FF8A3D" data-part="jk" data-color="#FF8A3D" data-name="오렌지" aria-pressed="false" aria-label="자켓 오렌지"></button>
+          <button class="chip" type="button" style="--c:#222222" data-part="jk" data-color="#222222" data-name="올블랙" aria-pressed="false" aria-label="자켓 블랙"></button>
+        </div></div>
+        <div class="part"><b>팬츠</b><div class="chips">
+          <button class="chip" type="button" style="--c:#111111" data-part="pt" data-color="#111111" data-name="블랙" aria-pressed="true" aria-label="팬츠 블랙"></button>
+          <button class="chip" type="button" style="--c:#F3E9D2" data-part="pt" data-color="#F3E9D2" data-name="크림" aria-pressed="false" aria-label="팬츠 크림"></button>
+          <button class="chip" type="button" style="--c:#24346B" data-part="pt" data-color="#24346B" data-name="네이비" aria-pressed="false" aria-label="팬츠 네이비"></button>
+          <button class="chip" type="button" style="--c:#6E7B4E" data-part="pt" data-color="#6E7B4E" data-name="카키" aria-pressed="false" aria-label="팬츠 카키"></button>
+          <button class="chip" type="button" style="--c:#FF5FA8" data-part="pt" data-color="#FF5FA8" data-name="핑크" aria-pressed="false" aria-label="팬츠 핑크"></button>
+        </div></div>
+        <div class="part"><b>헬멧</b><div class="chips">
+          <button class="chip" type="button" style="--c:#ffffff" data-part="hm" data-color="#ffffff" data-name="화이트" aria-pressed="true" aria-label="헬멧 화이트"></button>
+          <button class="chip" type="button" style="--c:#111111" data-part="hm" data-color="#111111" data-name="블랙" aria-pressed="false" aria-label="헬멧 블랙"></button>
+          <button class="chip" type="button" style="--c:#FFE53B" data-part="hm" data-color="#FFE53B" data-name="옐로" aria-pressed="false" aria-label="헬멧 옐로"></button>
+          <button class="chip" type="button" style="--c:#2BD2E2" data-part="hm" data-color="#2BD2E2" data-name="시안" aria-pressed="false" aria-label="헬멧 시안"></button>
+        </div></div>
+        <div class="part"><b>고글 렌즈</b><div class="chips">
+          <button class="chip" type="button" style="--c:#FFC83D" data-part="gl" data-color="#FFC83D" data-name="미러골드" aria-pressed="true" aria-label="고글 미러골드"></button>
+          <button class="chip" type="button" style="--c:#3D7BFF" data-part="gl" data-color="#3D7BFF" data-name="미러블루" aria-pressed="false" aria-label="고글 미러블루"></button>
+          <button class="chip" type="button" style="--c:#C04BFF" data-part="gl" data-color="#C04BFF" data-name="퍼플" aria-pressed="false" aria-label="고글 퍼플"></button>
+          <button class="chip" type="button" style="--c:#FF5F3D" data-part="gl" data-color="#FF5F3D" data-name="파이어레드" aria-pressed="false" aria-label="고글 파이어레드"></button>
+        </div></div>
+        <div class="look-actions">
+          <button class="btn lime" type="button" id="randomLook" data-burst>랜덤 룩 돌리기 🎲</button>
+          <a class="btn white" href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener">실제 의류 인스타에서 보기</a>
+        </div>
+        <p class="note">* 미리보기용 장난감이에요. 실제 컬러·사이즈 재고는 시즌마다 달라요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 강습 · 픽업 ===== -->
+<section id="lesson">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">LESSON & PICKUP</span><h2>처음이어도,<br>뚜벅이여도 괜찮아</h2></div>
+    </div>
+    <div class="bento">
+      <div class="card c-7 press">
+        <h3>스키 · 보드 강습</h3>
+        <p style="font-weight:600;margin-top:6px">넘어지는 법부터 턴까지. 렌탈하면서 같이 예약하면 동선이 확 줄어요.</p>
+        <div class="lesson-list">
+          <div class="lesson"><span class="ic bg-yellow">1:1</span><div><b>완전 입문 개인 강습</b><small>스키·보드 첫날, 2시간 집중 <span class="tag-ex">예시</span></small></div><span class="num">문의</span></div>
+          <div class="lesson"><span class="ic bg-cyan">1:2</span><div><b>커플 · 베프 강습</b><small>둘이 같이 배우고 같이 넘어지기 <span class="tag-ex">예시</span></small></div><span class="num">문의</span></div>
+          <div class="lesson"><span class="ic bg-pink">1:N</span><div><b>친구 그룹 강습</b><small>3~5명, 레벨 비슷하면 더 좋아요 <span class="tag-ex">예시</span></small></div><span class="num">문의</span></div>
+        </div>
+        <p class="note">강습 구성·요금은 시즌과 강사 일정에 따라 달라서 전화로 안내드려요.</p>
+      </div>
+      <div class="card c-5 bg-lime press">
+        <span class="sticker p">평일 FREE</span>
+        <h3 style="margin-top:14px">셔틀 타고 오면<br>우리가 데리러 감</h3>
+        <ol class="pickup-steps">
+          <li>평일 비발디파크 셔틀버스 탑승</li>
+          <li>도착 시간 맞춰 010-7927-4366로 전화</li>
+          <li>픽업 차량 타고 이글루 도착 → 렌탈 끝!</li>
+        </ol>
+        <svg class="bus" viewBox="0 0 150 80" aria-hidden="true"><g class="bus-move">
+          <rect x="6" y="10" width="136" height="52" rx="12" fill="#FFE53B" stroke="#111" stroke-width="3"/>
+          <rect x="18" y="20" width="26" height="18" rx="4" fill="#2BD2E2" stroke="#111" stroke-width="2.5"/>
+          <rect x="52" y="20" width="26" height="18" rx="4" fill="#2BD2E2" stroke="#111" stroke-width="2.5"/>
+          <rect x="86" y="20" width="26" height="18" rx="4" fill="#2BD2E2" stroke="#111" stroke-width="2.5"/>
+          <rect x="118" y="20" width="16" height="30" rx="3" fill="#fff" stroke="#111" stroke-width="2.5"/>
+          <circle cx="38" cy="64" r="10" fill="#111"/><circle cx="110" cy="64" r="10" fill="#111"/>
+          <circle cx="38" cy="64" r="4" fill="#fff"/><circle cx="110" cy="64" r="4" fill="#fff"/>
+        </g></svg>
+        <p class="note">픽업 가능 시간·장소는 당일 상황에 따라 달라요. 꼭 미리 전화 주세요!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 인스타 이벤트 ===== -->
+<section id="event">
+  <div class="wrap">
+    <div class="card event">
+      <svg class="star-doodle" viewBox="0 0 70 70" aria-hidden="true"><path d="M35 4 L42 26 L66 28 L47 42 L54 66 L35 52 L16 66 L23 42 L4 28 L28 26Z" fill="#FF5FA8" stroke="#111" stroke-width="3" stroke-linejoin="round"/></svg>
+      <div>
+        <span class="sticker w past">지난 시즌 레전드 이벤트</span>
+        <h2>"스키 타고<br><mark class="hl-cyan">제주도</mark> 가자!"</h2>
+        <p>네, 진짜 했어요. 팔로워 대상으로 제주도 경품 이벤트를. 이번 시즌 이벤트도 인스타에 제일 먼저 올라가니까 팔로우 해두는 게 이득이에요. <span class="tag-ex">예시: 팔로우 + 방문 인증 스토리 태그 → 추첨 선물</span></p>
+        <a class="btn ink" href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener" data-burst>@igloo_vivaldi 팔로우하러 가기 →</a>
+      </div>
+      <div class="polaroid">
+        <div class="ph">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="160" cy="40" r="18" fill="#FFE53B" stroke="#111" stroke-width="3"/>
+            <path d="M0 130 L50 70 L90 110 L130 60 L200 130 V200 H0Z" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M60 170 A40 40 0 0 1 140 170 Z" fill="#fff" stroke="#111" stroke-width="3"/>
+            <path d="M88 170V158A12 12 0 0 1 112 158V170Z" fill="#111"/>
+            <path d="M0 170 H200" stroke="#111" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="cap"><span>@igloo_vivaldi</span><button class="heart" type="button" id="likeBtn" aria-label="좋아요" data-burst>♡</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">ASK ME ANYTHING</span><h2>사장님한테<br>물어보기</h2></div>
+      <p class="lead">자주 받는 질문을 채팅으로 모아놨어요. 아래 말풍선을 톡 눌러보세요.</p>
+    </div>
+    <div class="card chat">
+      <div class="chat-top">
+        <span class="ava"><svg aria-hidden="true"><use href="#igloo"/></svg></span>
+        <div><b>이글루 렌탈샵</b><small>24시간 답장 대기중</small></div>
+        <button class="btn white sm" type="button" id="chatReset">대화 지우기</button>
+      </div>
+      <div class="chat-log" id="chatLog" aria-live="polite">
+        <div class="msg shop">안녕하세요! 이글루 렌탈샵이에요 ☃ 궁금한 거 아래에서 골라주세요. 더 급한 건 010-7927-4366으로 바로 전화 주셔도 돼요.</div>
+      </div>
+      <div class="chat-quick" id="chatQuick"><p>자주 묻는 질문</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 문의 · 오시는 길 ===== -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">BOOK & VISIT</span><h2>찜해두고,<br>찾아오기</h2></div>
+    </div>
+    <div class="bento">
+      <div class="card c-7" id="reserve">
+        <h3>예약 문의 남기기</h3>
+        <p style="font-weight:600;margin-top:6px">남겨주시면 확인 후 연락드려요. 급하면 전화가 제일 빨라요!</p>
+        <form class="form" id="resForm" novalidate>
+          <div class="field"><label for="fName">이름</label><input id="fName" name="name" required placeholder="홍길동" autocomplete="name"></div>
+          <div class="field"><label for="fTel">연락처</label><input id="fTel" name="tel" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></div>
+          <div class="field"><label for="fDate">방문 날짜</label><input id="fDate" name="date" type="date" required></div>
+          <div class="field"><label for="fPeople">인원</label>
+            <select id="fPeople" name="people"></select></div>
+          <div class="field full"><label for="fPkg">관심 있는 패키지</label>
+            <select id="fPkg" name="pkg">
+              <option value="p4">4시간 패키지</option>
+              <option value="p6" selected>6시간 패키지</option>
+              <option value="dawn">새벽 패키지</option>
+              <option value="night">밤샘 패키지</option>
+              <option value="item">장비·의류 단품</option>
+              <option value="lesson">강습 같이 문의</option>
+            </select></div>
+          <div class="field full"><label for="fMemo">하고 싶은 말</label><textarea id="fMemo" name="memo" placeholder="예) 보드 2, 스키 2 / 셔틀로 가요, 픽업 부탁드려요"></textarea></div>
+          <p class="form-note">목업 페이지라 실제로 전송되지 않아요.</p>
+          <button class="btn pink" type="submit" data-burst>문의 보내기 ✈</button>
+        </form>
+      </div>
+
+      <div class="card c-5 bg-cyan">
+        <h3>오시는 길</h3>
+        <div class="map">
+          <svg viewBox="0 0 320 190" role="img" aria-label="비발디파크에서 이글루 렌탈샵까지 약도">
+            <path d="M-10 150 C 60 150, 70 70, 150 90 S 250 40, 330 50" fill="none" stroke="#111" stroke-width="18" stroke-linecap="round"/>
+            <path d="M-10 150 C 60 150, 70 70, 150 90 S 250 40, 330 50" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 9"/>
+            <g transform="translate(46 128)"><path d="M0 0 C -14 -14, -14 -34, 0 -34 C 14 -34, 14 -14, 0 0Z" fill="#FF5FA8" stroke="#111" stroke-width="3"/><circle cx="0" cy="-22" r="5" fill="#fff" stroke="#111" stroke-width="2"/></g>
+            <rect x="8" y="140" width="92" height="26" rx="8" fill="#fff" stroke="#111" stroke-width="2.5"/>
+            <text x="54" y="158" text-anchor="middle" font-family="Black Han Sans, sans-serif" font-size="14" fill="#111">비발디파크</text>
+            <g transform="translate(262 44)"><path d="M0 0 C -16 -16, -16 -38, 0 -38 C 16 -38, 16 -16, 0 0Z" fill="#FFE53B" stroke="#111" stroke-width="3"/><path d="M-8 -20 A8 8 0 0 1 8 -20 Z" fill="#fff" stroke="#111" stroke-width="2"/></g>
+            <rect x="214" y="58" width="96" height="26" rx="8" fill="#111"/>
+            <text x="262" y="76" text-anchor="middle" font-family="Black Han Sans, sans-serif" font-size="14" fill="#FFE53B">이글루 렌탈샵</text>
+            <g transform="rotate(-6 150 128)"><rect x="112" y="114" width="78" height="28" rx="8" fill="#FFE53B" stroke="#111" stroke-width="2.5"/>
+            <text x="151" y="133" text-anchor="middle" font-family="Black Han Sans, sans-serif" font-size="14" fill="#111">차로 약 7분</text></g>
+            <text x="314" y="184" text-anchor="end" font-family="Gothic A1, sans-serif" font-size="10" font-weight="700" fill="#111">약도 (실제 축척 아님)</text>
+          </svg>
+        </div>
+        <p class="addr" id="addrText">강원특별자치도 홍천군 서면 한서로 2235</p>
+        <ul class="visit-meta">
+          <li><b>영업</b>시즌 중 24시간</li>
+          <li><b>전화</b><a href="tel:01079274366">010-7927-4366</a> · <a href="tel:050713774366">0507-1377-4366</a></li>
+          <li><b>인스타</b><a href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener">@igloo_vivaldi</a></li>
+        </ul>
+        <div class="visit-btns">
+          <button class="btn sm" type="button" id="copyAddr" data-burst>주소 복사</button>
+          <a class="btn white sm" href="https://map.naver.com/p/search/%EB%B9%84%EB%B0%9C%EB%94%94%ED%8C%8C%ED%81%AC%20%EC%9D%B4%EA%B8%80%EB%A3%A8%20%EB%A0%8C%ED%83%88%EC%83%B5" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="btn white sm" href="https://map.kakao.com/?q=%EB%B9%84%EB%B0%9C%EB%94%94%ED%8C%8C%ED%81%AC%20%EC%9D%B4%EA%B8%80%EB%A3%A8%20%EB%A0%8C%ED%83%88%EC%83%B5" target="_blank" rel="noopener">카카오맵</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 전화 ===== -->
+<section id="call" style="padding-top:20px">
+  <div class="wrap">
+    <div class="card call bg-ink">
+      <span class="sticker p" style="top:18px;left:18px">24H 받음</span>
+      <h2>고민은 리프트만<br>늦출 뿐이야</h2>
+      <p>새벽이든 밤이든 일단 전화. 사이즈·인원·시간만 말해주면 끝.</p>
+      <a class="call-big" href="tel:01079274366" data-burst><svg aria-hidden="true"><use href="#phone"/></svg>010-7927-4366</a>
+      <div class="call-sub">
+        <a class="btn white sm" href="tel:050713774366">0507-1377-4366</a>
+        <a class="btn cyan sm" href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener">인스타 DM</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark"><svg aria-hidden="true"><use href="#igloo"/></svg></span><span class="logo-txt"><b>IGLOO_RENTAL</b><small>비발디파크 이글루 렌탈샵</small></span></a>
+        <p style="margin-top:14px">스키 · 보드 · 고급의류 · 렌탈 · 리프트 · 패키지 · 강습</p>
+      </div>
+      <div>
+        <p>강원특별자치도 홍천군 서면 한서로 2235</p>
+        <p>010-7927-4366 · 0507-1377-4366 · 시즌 중 24시간</p>
+        <p>Instagram <a href="https://www.instagram.com/igloo_vivaldi/" target="_blank" rel="noopener">@igloo_vivaldi</a></p>
+        <p style="opacity:.7;margin-top:8px">© 2026 IGLOO_RENTAL · 디자인 시안 02 톡톡 팝</p>
+      </div>
+    </div>
+    <p class="disclaimer">목업용 예시 정보 — 패키지 요금은 25/26 시즌 기준이며 변동될 수 있어요. '예시'·* 표시 항목을 포함한 실제 요금·운영은 매장에 문의해 주세요.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="fx" aria-hidden="true"></div>
+
+<script>
+(function () {
+  'use strict';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(s, c) { return (c || document).querySelector(s); }
+  function $$(s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); }
+  function fmt(n) { return Number(n).toLocaleString('ko-KR'); }
+  function won(n) { return fmt(n) + '원'; }
+
+  /* ---- 토스트 ---- */
+  var toastEl = $('#toast'), toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2800);
+  }
+
+  /* ---- 눈송이 · 색종이 파티클 ---- */
+  var fx = $('#fx');
+  var colors = ['#FFE53B', '#FF5FA8', '#2BD2E2', '#B6F23A', '#ffffff', '#A98BFF'];
+  var glyphs = ['❄', '✱', '★', '●', '■', '▲'];
+  function burst(x, y, n) {
+    if (reduce) return;
+    n = n || 14;
+    for (var i = 0; i < n; i++) {
+      var s = document.createElement('span');
+      var a = Math.random() * Math.PI * 2;
+      var d = 40 + Math.random() * 80;
+      s.className = 'bit';
+      s.textContent = glyphs[i % glyphs.length];
+      s.style.left = x + 'px';
+      s.style.top = y + 'px';
+      s.style.color = colors[i % colors.length];
+      s.style.fontSize = (12 + Math.random() * 14) + 'px';
+      s.style.setProperty('--dx', (Math.cos(a) * d).toFixed(1) + 'px');
+      s.style.setProperty('--dy', (Math.sin(a) * d - 30).toFixed(1) + 'px');
+      s.style.setProperty('--rot', (Math.random() * 360 - 180).toFixed(0) + 'deg');
+      s.addEventListener('animationend', function () { this.remove(); });
+      fx.appendChild(s);
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-burst]');
+    if (!t) return;
+    var x = e.clientX, y = e.clientY;
+    if (!e.detail) { var r = t.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top + r.height / 2; }
+    burst(x, y);
+  });
+
+  /* ---- 모바일 메뉴 ---- */
+  var menuBtn = $('#menuBtn'), mnav = $('#mnav');
+  menuBtn.addEventListener('click', function () {
+    var open = mnav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? '닫기 ✕' : '메뉴 ☰';
+  });
+  $$('a', mnav).forEach(function (a) {
+    a.addEventListener('click', function () {
+      mnav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '메뉴 ☰';
+    });
+  });
+
+  /* ---- 지금 시각 (24시간 영업 강조) ---- */
+  var clockEl = $('#nowClock');
+  function tick() {
+    var d = new Date();
+    var hh = String(d.getHours()).padStart(2, '0'), mm = String(d.getMinutes()).padStart(2, '0');
+    clockEl.textContent = '지금 ' + hh + ':' + mm + ' · OPEN';
+  }
+  tick(); setInterval(tick, 30000);
+
+  /* ---- 요금 데이터 · 주중/주말 토글 ---- */
+  var PRICES = {
+    p4: { wd: 69000, we: 77000, name: '4시간 패키지' },
+    p6: { wd: 83000, we: 92000, name: '6시간 패키지' },
+    dawn: { wd: 59000, we: 65000, name: '새벽 패키지*' },
+    night: { wd: 89000, we: 98000, name: '밤샘 패키지*' }
+  };
+  var GOGGLE = 5000;
+  var mode = 'wd';
+  function setMode(m) {
+    mode = m;
+    document.body.setAttribute('data-mode', m);
+    $$('[data-mode-switch]').forEach(function (sw) {
+      sw.setAttribute('aria-checked', String(m === 'we'));
+      sw.setAttribute('aria-label', m === 'we' ? '주중 요금 보기' : '주말 요금 보기');
+    });
+    $$('[data-wd]').forEach(function (el) {
+      el.textContent = fmt(el.getAttribute('data-' + m));
+      el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop');
+    });
+    $$('.mode-label').forEach(function (el) { el.textContent = (m === 'we' ? '주말' : '주중') + ' 1인'; });
+    renderCalc();
+  }
+  $$('[data-mode-switch]').forEach(function (sw) {
+    sw.addEventListener('click', function (e) {
+      setMode(mode === 'wd' ? 'we' : 'wd');
+      var r = sw.getBoundingClientRect();
+      burst(e.clientX || r.left + r.width / 2, e.clientY || r.top + r.height / 2, 8);
+    });
+  });
+
+  /* ---- N빵 계산기 ---- */
+  var calc = { pkg: 'p6', people: 4, goggle: 0 };
+  var crowdColors = ['#FF5FA8', '#FFE53B', '#2BD2E2', '#B6F23A', '#A98BFF', '#FF8A3D'];
+  function crowdMsg(n) {
+    if (n === 1) return '혼자 가도 멋있다, 혼스키·혼보 인정!';
+    if (n === 2) return '둘이면 커플이야 우정이야? 아무튼 GO';
+    if (n <= 4) return '딱 차 한 대 각!';
+    if (n <= 8) return '단톡방 소집 완료, 사진 많이 찍자';
+    if (n <= 14) return '이 정도면 MT 아님? 미리 연락 필수!';
+    return '단체 손님 환영! 꼭 전화로 먼저 잡아주세요';
+  }
+  function renderCalc() {
+    var p = PRICES[calc.pkg];
+    var unit = p[mode];
+    var pkgSum = unit * calc.people;
+    var gogSum = GOGGLE * calc.goggle;
+    var total = pkgSum + gogSum;
+    $('#peopleOut').textContent = calc.people;
+    $('#goggleOut').textContent = calc.goggle;
+    $('#rMode').textContent = mode === 'we' ? '주말' : '주중';
+    $('#rPkg').textContent = p.name + ' × ' + calc.people;
+    $('#rPkgSum').textContent = won(pkgSum);
+    $('#rGog').textContent = '고글 × ' + calc.goggle;
+    $('#rGogSum').textContent = won(gogSum);
+    var totalEl = $('#rTotal'), perEl = $('#rPer');
+    totalEl.textContent = won(total);
+    perEl.textContent = '약 ' + won(Math.ceil(total / calc.people / 100) * 100);
+    [totalEl, perEl].forEach(function (el) { el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); });
+    $('#calcMsg').textContent = crowdMsg(calc.people);
+    var crowd = $('#crowd');
+    crowd.innerHTML = '';
+    for (var i = 0; i < calc.people; i++) {
+      var s = document.createElement('span');
+      s.style.setProperty('--pc', crowdColors[i % crowdColors.length]);
+      crowd.appendChild(s);
+    }
+    $$('[data-step]').forEach(function (b) {
+      var key = b.getAttribute('data-step'), dlt = Number(b.getAttribute('data-delta'));
+      if (key === 'people') b.disabled = dlt < 0 ? calc.people <= 1 : calc.people >= 20;
+      else b.disabled = dlt < 0 ? calc.goggle <= 0 : calc.goggle >= calc.people;
+    });
+  }
+  $$('input[name="pkg"]').forEach(function (r) {
+    r.addEventListener('change', function () { calc.pkg = r.value; renderCalc(); });
+  });
+  $$('[data-step]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var key = b.getAttribute('data-step'), dlt = Number(b.getAttribute('data-delta'));
+      if (key === 'people') {
+        calc.people = Math.min(20, Math.max(1, calc.people + dlt));
+        if (calc.goggle > calc.people) calc.goggle = calc.people;
+      } else {
+        calc.goggle = Math.min(calc.people, Math.max(0, calc.goggle + dlt));
+      }
+      renderCalc();
+    });
+  });
+
+  /* ---- 문의 폼 ---- */
+  var form = $('#resForm'), peopleSel = $('#fPeople');
+  for (var i = 1; i <= 20; i++) {
+    var o = document.createElement('option');
+    o.value = i; o.textContent = i + '명' + (i === 20 ? ' 이상' : '');
+    if (i === 4) o.selected = true;
+    peopleSel.appendChild(o);
+  }
+  var today = new Date();
+  var iso = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+  $('#fDate').min = iso;
+
+  $('#calcToForm').addEventListener('click', function () {
+    peopleSel.value = String(calc.people);
+    $('#fPkg').value = calc.pkg;
+    var memo = $('#fMemo');
+    memo.value = '[계산기] ' + (mode === 'we' ? '주말' : '주중') + ' ' + PRICES[calc.pkg].name + ' ' + calc.people + '명' +
+      (calc.goggle ? ', 고글 ' + calc.goggle + '개' : '') + ' / 예상 ' + $('#rTotal').textContent;
+    $('#reserve').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(function () { $('#fName').focus({ preventScroll: true }); }, reduce ? 0 : 600);
+    toast('계산한 구성을 문의 폼에 담아뒀어요!');
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      toast('이름 · 연락처 · 날짜는 꼭 적어주세요!');
+      return;
+    }
+    var name = $('#fName').value.trim();
+    toast((name || '고객') + '님, 문의 접수 완료! (목업이라 실제 전송은 안 돼요)');
+    form.reset();
+    peopleSel.value = '4';
+  });
+
+  /* ---- 오늘의 렌탈 룩 ---- */
+  var lookSvg = $('#lookSvg'), skier = $('#skier'), lookNameEl = $('#lookName');
+  var look = { jk: '핫핑크', pt: '블랙', hm: '화이트', gl: '미러골드' };
+  var vibes = ['인스타 피드 찢는 룩', '리프트 줄에서 제일 눈에 띄는 룩', '친구가 사진 찍어달라고 조르는 룩',
+    '넘어져도 힙한 룩', '슬로프 위 신호등 룩', '단체사진 센터 확정 룩', '곤돌라에서 셀카 백 장 룩'];
+  function hop() {
+    if (reduce) return;
+    skier.classList.remove('hop'); void skier.getBoundingClientRect(); skier.classList.add('hop');
+  }
+  function updateLookName() {
+    var v = vibes[Math.floor(Math.random() * vibes.length)];
+    lookNameEl.textContent = look.jk + ' 자켓 × ' + look.pt + ' 팬츠 — ' + v;
+  }
+  function pick(chip) {
+    var part = chip.getAttribute('data-part');
+    $$('.chip[data-part="' + part + '"]').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+    chip.setAttribute('aria-pressed', 'true');
+    lookSvg.style.setProperty('--' + part, chip.getAttribute('data-color'));
+    look[part] = chip.getAttribute('data-name');
+  }
+  $$('.chip[data-part]').forEach(function (chip) {
+    chip.addEventListener('click', function () { pick(chip); updateLookName(); hop(); });
+  });
+  $('#randomLook').addEventListener('click', function () {
+    ['jk', 'pt', 'hm', 'gl'].forEach(function (part) {
+      var list = $$('.chip[data-part="' + part + '"]');
+      pick(list[Math.floor(Math.random() * list.length)]);
+    });
+    updateLookName(); hop();
+  });
+
+  /* ---- 인스타 좋아요 ---- */
+  var likeBtn = $('#likeBtn'), liked = false;
+  likeBtn.addEventListener('click', function () {
+    liked = !liked;
+    likeBtn.textContent = liked ? '♥' : '♡';
+    likeBtn.setAttribute('aria-pressed', String(liked));
+    if (liked) toast('하트 꾹! 진짜 팔로우는 인스타에서 해주세요 :)');
+  });
+
+  /* ---- FAQ 채팅 ---- */
+  var FAQ = [
+    { q: '진짜 24시간이에요? 새벽 3시에 가도 돼요?', a: '네! 시즌 중엔 불 안 꺼요. 새벽·밤샘 패키지도 있어서 야간 끝나고 반납하러 와도 OK. 혹시 모르니 출발 전에 전화 한 통만 주세요.' },
+    { q: '평일 무료 픽업은 어떻게 받아요?', a: '평일에 비발디파크 셔틀버스 타고 오시는 분들은 무료로 모시러 가요. 도착 시간 맞춰 010-7927-4366으로 미리 전화 주세요. 픽업 시간·위치는 그날 상황 보고 안내드려요.' },
+    { q: '일반 의류는 진짜 하나도 없어요?', a: '진짜 없어요. 전부 프리미엄 라인으로만 채웠어요. 사진 찍어보면 차이 바로 납니다 😎' },
+    { q: '사이즈 다양해요? 키가 크거나 작아도?', a: '아이부터 빅사이즈까지 최대한 갖춰두고 있어요. 특이 사이즈면 방문일이랑 같이 미리 알려주세요. 챙겨둘게요! (재고는 시즌 상황에 따라 달라요)' },
+    { q: '리프트권 없이 장비만 빌려도 돼요?', a: '그럼요. 장비만, 의류만 단품 렌탈도 돼요. 다만 리프트까지 탈 거면 패키지가 훨씬 이득이에요.' },
+    { q: '비발디파크에서 얼마나 걸려요?', a: '차로 약 7분이에요. 주소는 강원특별자치도 홍천군 서면 한서로 2235! 아래 오시는 길에서 주소 복사 버튼 눌러서 내비에 바로 붙여넣으세요.' },
+    { q: '강습도 같이 예약돼요?', a: '스키·보드 강습 다 돼요. 완전 처음이면 입문 강습 추천! 인원이랑 레벨 알려주시면 맞춰서 잡아드려요.' },
+    { q: '예약 안 하고 그냥 가도 돼요?', a: '가능해요! 다만 주말·연휴엔 붐비니까 미리 연락 주시면 사이즈 맞춰 세팅해 둘게요. 그럼 렌탈 진짜 금방 끝나요.' }
+  ];
+  var log = $('#chatLog'), quick = $('#chatQuick'), busy = false;
+  var firstMsg = log.innerHTML;
+  function addMsg(cls, text) {
+    var d = document.createElement('div');
+    d.className = 'msg ' + cls;
+    if (text) d.textContent = text;
+    log.appendChild(d);
+    log.scrollTop = log.scrollHeight;
+    return d;
+  }
+  function buildChips() {
+    $$('.qchip', quick).forEach(function (c) { c.remove(); });
+    FAQ.forEach(function (f) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'qchip'; b.textContent = f.q;
+      b.addEventListener('click', function () {
+        if (busy || b.classList.contains('used')) return;
+        busy = true;
+        b.classList.add('used'); b.setAttribute('aria-disabled', 'true');
+        addMsg('me', f.q);
+        var t = addMsg('shop typing', '');
+        t.innerHTML = '<i></i><i></i><i></i>';
+        setTimeout(function () {
+          t.classList.remove('typing');
+          t.textContent = f.a;
+          log.scrollTop = log.scrollHeight;
+          busy = false;
+        }, reduce ? 0 : 800);
+      });
+      quick.appendChild(b);
+    });
+  }
+  buildChips();
+  $('#chatReset').addEventListener('click', function () {
+    log.innerHTML = firstMsg; busy = false; buildChips();
+  });
+
+  /* ---- 주소 복사 ---- */
+  function copyText(txt) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(txt);
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement('textarea');
+      ta.value = txt; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0'; ta.style.left = '0'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.select();
+      try { if (document.execCommand('copy')) resolve(); else reject(new Error('copy failed')); }
+      catch (err) { reject(err); }
+      ta.remove();
+    });
+  }
+  $('#copyAddr').addEventListener('click', function () {
+    var addr = $('#addrText').textContent.trim();
+    copyText(addr).then(function () { toast('주소 복사 완료! 내비에 붙여넣기 ㄱㄱ'); })
+      .catch(function () { toast('복사가 안 됐어요. 주소: ' + addr); });
+  });
+
+  renderCalc();
+})();
+</script>
+</body>
+</html>
